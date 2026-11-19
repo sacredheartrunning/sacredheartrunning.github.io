@@ -1,18 +1,47 @@
-﻿date,sport,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
-2023-10-28,xc,KHSAA State Cross Country Championships,Varsity,5000,57,Samantha Koch,12,Sacred Heart,20:52.06,FINISHED,milesplit,https://ky.milesplit.com/meets/572980/results?type=formatted
-2023-10-21,xc,KHSAA Region 4 Class 3A,Varsity,5000,13,Samantha Koch,12,Sacred Heart,19:24.52,FINISHED,milesplit,https://ky.milesplit.com/meets/575245/results?type=formatted
-2023-10-03,xc,KTCCCA High School Meet of Champions,High School,5000,9,Samantha Koch,12,Sacred Heart,20:44.16,FINISHED,milesplit,https://ky.milesplit.com/meets/566955/results?type=formatted
-2023-09-29,xc,Louisville XC Classic,Invitational,5000,23,Samantha Koch,12,Sacred Heart,20:25.70,FINISHED,milesplit,https://ky.milesplit.com/meets/515295/results?type=formatted
-2023-09-23,xc,Midwest Catholic XC Championships,Championship,5000,5,Samantha Koch,12,Sacred Heart,19:34.10,FINISHED,milesplit,https://ky.milesplit.com/meets/520427/results?type=formatted
-2023-09-15,xc,Trinity / Valkyrie Invitational,Seeded,5000,42,Samantha Koch,12,Sacred Heart,19:22.60,FINISHED,milesplit,https://ky.milesplit.com/meets/525162/results?type=formatted
-2023-09-02,xc,City Auto MEMPHIS TWILIGHT XC CLASSIC,Varsity,5000,57,Samantha Koch,12,Sacred Heart,21:12.20,FINISHED,milesplit,https://ky.milesplit.com/meets/525153/results?type=formatted
-2023-08-19,xc,Central Kentucky Run for the Gold,Varsity,5000,42,Samantha Koch,12,Sacred Heart,20:23.53,FINISHED,milesplit,https://ky.milesplit.com/meets/556928/results?type=formatted
-2022-10-28,xc,KHSAA State Cross Country Championships,3A,5000,95,Samantha Koch,11,Sacred Heart,21:19.60,FINISHED,milesplit,https://ky.milesplit.com/meets/496177/results?type=formatted
-2022-10-22,xc,KHSAA Region 4 Class 3A,Varsity,5000,25,Samantha Koch,11,Sacred Heart,21:23.39,FINISHED,milesplit,https://ky.milesplit.com/meets/502368/results?type=formatted
-2022-10-14,xc,KTCCCA Meet of Champions ,Varsity,5000,26,Samantha Koch,11,Sacred Heart,21:19.16,FINISHED,milesplit,https://ky.milesplit.com/meets/496752/results?type=formatted
-2022-09-30,xc,Louisville XC Classic,Varsity,5000,85,Samantha Koch,11,Sacred Heart,21:17.80,FINISHED,milesplit,https://ky.milesplit.com/meets/458220/results?type=formatted
-2022-09-24,xc,Hillbilly Run,Varsity,5000,48,Samantha Koch,11,Sacred Heart,21:32.21,FINISHED,milesplit,https://ky.milesplit.com/meets/486423/results?type=formatted
-2022-09-16,xc,Trinity / Valkyrie Invitational,Elite,5000,77,Samantha Koch,11,Sacred Heart,21:10.04,FINISHED,milesplit,https://ky.milesplit.com/meets/462003/results?type=formatted
-2022-09-03,xc,Ryle Invitational ,Varsity,5000,26,Samantha Koch,11,Sacred Heart,22:21.10,FINISHED,milesplit,https://ky.milesplit.com/meets/478729/results?type=formatted
-2022-08-27,xc,Tiger Run,Varsity,5000,51,Samantha Koch,11,Sacred Heart,21:35.92,FINISHED,milesplit,https://ky.milesplit.com/meets/484033/results?type=formatted
-2022-08-20,xc,Central Kentucky Run for the Gold,Varsity,5000,90,Samantha Koch,11,Sacred Heart,22:30.96,FINISHED,milesplit,https://ky.milesplit.com/meets/485983/results?type=formatted
+﻿date,sport,season_type,event_name,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
+2024-05-20,track,Outdoor,1600m,Class 3A Region 4,Outdoor · 1600m · Varsity,1600,5,Samantha Koch,12,Sacred Heart,5:35.71,FINISHED,milesplit,https://ky.milesplit.com/meets/615734/results
+2024-05-15,track,Outdoor,800m,Louisville Meet of Champions,Outdoor · 800m · Varsity,800,5,Samantha Koch,12,Sacred Heart,2:24.11,FINISHED,milesplit,https://ky.milesplit.com/meets/583135/results
+2024-04-27,track,Outdoor,800m,Brother Borgia/Coach Cooper Invitational,Outdoor · 800m · Varsity,800,10,Samantha Koch,12,Sacred Heart,2:30.51,FINISHED,milesplit,https://ky.milesplit.com/meets/593513/results
+2024-04-27,track,Outdoor,Mile,Brother Borgia/Coach Cooper Invitational,Outdoor · Mile · Varsity,1609.344,17,Samantha Koch,12,Sacred Heart,5:28.19,FINISHED,milesplit,https://ky.milesplit.com/meets/593513/results
+2024-04-20,track,Outdoor,800m,Eastern Relays,Outdoor · 800m · Varsity,800,46,Samantha Koch,12,Sacred Heart,2:29.82,FINISHED,milesplit,https://ky.milesplit.com/meets/579410/results
+2024-04-20,track,Outdoor,Mile,Eastern Relays,Outdoor · Mile · Varsity,1609.344,32,Samantha Koch,12,Sacred Heart,5:29.22,FINISHED,milesplit,https://ky.milesplit.com/meets/579410/results
+2024-04-13,track,Outdoor,1600m,Johnny Conn Invitational,Outdoor · 1600m · Varsity,1600,6,Samantha Koch,12,Sacred Heart,5:36.99,FINISHED,milesplit,https://ky.milesplit.com/meets/583055/results
+2024-04-13,track,Outdoor,800m,Johnny Conn Invitational,Outdoor · 800m · Varsity,800,6,Samantha Koch,12,Sacred Heart,2:30.41,FINISHED,milesplit,https://ky.milesplit.com/meets/583055/results
+2024-03-23,track,Outdoor,1600m,OC Kick-Off Classic,Outdoor · 1600m · Varsity,1600,5,Samantha Koch,12,Sacred Heart,5:34.10,FINISHED,milesplit,https://ky.milesplit.com/meets/580857/results
+2024-03-23,track,Outdoor,800m,OC Kick-Off Classic,Outdoor · 800m · Varsity,800,4,Samantha Koch,12,Sacred Heart,2:29.05,FINISHED,milesplit,https://ky.milesplit.com/meets/580857/results
+2024-03-20,track,Outdoor,1600m,St Xavier All-Comers 1,Outdoor · 1600m · High School,1600,1,Samantha Koch,12,Sacred Heart,5:30.19,FINISHED,milesplit,https://ky.milesplit.com/meets/593509/results
+2024-03-16,track,Outdoor,1600m,Harry Greschel Invitational,Outdoor · 1600m · Varsity,1600,3,Samantha Koch,12,Sacred Heart,5:38.92,FINISHED,milesplit,https://ky.milesplit.com/meets/569742/results
+2024-03-16,track,Outdoor,800m,Harry Greschel Invitational,Outdoor · 800m · Varsity,800,1,Samantha Koch,12,Sacred Heart,2:30.06,FINISHED,milesplit,https://ky.milesplit.com/meets/569742/results
+2024-03-02,track,Indoor,1500m,Class 3A KHSAA Indoor Track & Field State Championship,Indoor · 1500m · High School,1500,12,Samantha Koch,12,Sacred Heart,5:00.38,FINISHED,milesplit,https://ky.milesplit.com/meets/594083/results
+2024-02-09,track,Indoor,800m,Eastern Indoors,Indoor · 800m · Varsity,800,59,Samantha Koch,12,Sacred Heart,2:33.98,FINISHED,milesplit,https://ky.milesplit.com/meets/579414/results
+2024-02-09,track,Indoor,Mile,Eastern Indoors,Indoor · Mile · Varsity,1609.344,41,Samantha Koch,12,Sacred Heart,5:31.22,FINISHED,milesplit,https://ky.milesplit.com/meets/579414/results
+2024-02-03,track,Indoor,800m,Louisville Indoor Games,Indoor · 800m · High School,800,26,Samantha Koch,12,Sacred Heart,2:34.21,FINISHED,milesplit,https://ky.milesplit.com/meets/585349/results
+2024-02-03,track,Indoor,Mile,Louisville Indoor Games,Indoor · Mile · High School,1609.344,34,Samantha Koch,12,Sacred Heart,5:46.79,FINISHED,milesplit,https://ky.milesplit.com/meets/585349/results
+2023-10-28,xc,,,KHSAA State Cross Country Championships,Varsity,5000,57,Samantha Koch,12,Sacred Heart,20:52.06,FINISHED,milesplit,https://ky.milesplit.com/meets/572980/results?type=formatted
+2023-10-21,xc,,,KHSAA Region 4 Class 3A,Varsity,5000,13,Samantha Koch,12,Sacred Heart,19:24.52,FINISHED,milesplit,https://ky.milesplit.com/meets/575245/results?type=formatted
+2023-10-03,xc,,,KTCCCA High School Meet of Champions,High School,5000,9,Samantha Koch,12,Sacred Heart,20:44.16,FINISHED,milesplit,https://ky.milesplit.com/meets/566955/results?type=formatted
+2023-09-29,xc,,,Louisville XC Classic,Invitational,5000,23,Samantha Koch,12,Sacred Heart,20:25.70,FINISHED,milesplit,https://ky.milesplit.com/meets/515295/results?type=formatted
+2023-09-23,xc,,,Midwest Catholic XC Championships,Championship,5000,5,Samantha Koch,12,Sacred Heart,19:34.10,FINISHED,milesplit,https://ky.milesplit.com/meets/520427/results?type=formatted
+2023-09-15,xc,,,Trinity / Valkyrie Invitational,Seeded,5000,42,Samantha Koch,12,Sacred Heart,19:22.60,FINISHED,milesplit,https://ky.milesplit.com/meets/525162/results?type=formatted
+2023-09-02,xc,,,City Auto MEMPHIS TWILIGHT XC CLASSIC,Varsity,5000,57,Samantha Koch,12,Sacred Heart,21:12.20,FINISHED,milesplit,https://ky.milesplit.com/meets/525153/results?type=formatted
+2023-08-19,xc,,,Central Kentucky Run for the Gold,Varsity,5000,42,Samantha Koch,12,Sacred Heart,20:23.53,FINISHED,milesplit,https://ky.milesplit.com/meets/556928/results?type=formatted
+2023-05-22,track,Outdoor,1600m,Class 3A Region 4,Outdoor · 1600m · Varsity,1600,8,Samantha Koch,11,Sacred Heart,5:50.62,FINISHED,milesplit,https://ky.milesplit.com/meets/547731/results
+2023-05-09,track,Outdoor,1600m,St. X JV Meet #2,Outdoor · 1600m · High School,1600,8,Samantha Koch,11,Sacred Heart,5:58.61,FINISHED,milesplit,https://ky.milesplit.com/meets/513099/results
+2023-04-15,track,Outdoor,1600m,Johnny Conn Invitational,Outdoor · 1600m · Varsity,1600,13,Samantha Koch,11,Sacred Heart,5:51.39,FINISHED,milesplit,https://ky.milesplit.com/meets/513051/results
+2023-04-11,track,Outdoor,1600m,Saint Xavier Master Meet #2 (JV Meet) Full,Outdoor · 1600m · High School,1600,4,Samantha Koch,11,Sacred Heart,5:53.08,FINISHED,milesplit,https://ky.milesplit.com/meets/513098/results
+2023-04-11,track,Outdoor,800m,Saint Xavier Master Meet #2 (JV Meet) Full,Outdoor · 800m · High School,800,7,Samantha Koch,11,Sacred Heart,2:42.63,FINISHED,milesplit,https://ky.milesplit.com/meets/513098/results
+2023-03-25,track,Outdoor,1600m,OC Kick-Off Classic,Outdoor · 1600m · Varsity,1600,9,Samantha Koch,11,Sacred Heart,5:50.44,FINISHED,milesplit,https://ky.milesplit.com/meets/506606/results
+2023-03-25,track,Outdoor,800m,OC Kick-Off Classic,Outdoor · 800m · Varsity,800,6,Samantha Koch,11,Sacred Heart,2:40.09,FINISHED,milesplit,https://ky.milesplit.com/meets/506606/results
+2023-03-21,track,Outdoor,1600m,Saint Xavier Master Meet #1,Outdoor · 1600m · High School,1600,1,Samantha Koch,11,Sacred Heart,5:53.58,FINISHED,milesplit,https://ky.milesplit.com/meets/513094/results
+2023-03-21,track,Outdoor,800m,Saint Xavier Master Meet #1,Outdoor · 800m · High School,800,3,Samantha Koch,11,Sacred Heart,2:43.86,FINISHED,milesplit,https://ky.milesplit.com/meets/513094/results
+2023-03-06,track,Outdoor,1600m,SHA Master Meet 1,Outdoor · 1600m · Varsity,1600,2,Samantha Koch,11,Sacred Heart,5:50.39,FINISHED,milesplit,https://ky.milesplit.com/meets/517286/results
+2023-03-06,track,Outdoor,800m,SHA Master Meet 1,Outdoor · 800m · Varsity,800,3,Samantha Koch,11,Sacred Heart,2:46.18,FINISHED,milesplit,https://ky.milesplit.com/meets/517286/results
+2022-10-28,xc,,,KHSAA State Cross Country Championships,3A,5000,95,Samantha Koch,11,Sacred Heart,21:19.60,FINISHED,milesplit,https://ky.milesplit.com/meets/496177/results?type=formatted
+2022-10-22,xc,,,KHSAA Region 4 Class 3A,Varsity,5000,25,Samantha Koch,11,Sacred Heart,21:23.39,FINISHED,milesplit,https://ky.milesplit.com/meets/502368/results?type=formatted
+2022-10-14,xc,,,KTCCCA Meet of Champions ,Varsity,5000,26,Samantha Koch,11,Sacred Heart,21:19.16,FINISHED,milesplit,https://ky.milesplit.com/meets/496752/results?type=formatted
+2022-09-30,xc,,,Louisville XC Classic,Varsity,5000,85,Samantha Koch,11,Sacred Heart,21:17.80,FINISHED,milesplit,https://ky.milesplit.com/meets/458220/results?type=formatted
+2022-09-24,xc,,,Hillbilly Run,Varsity,5000,48,Samantha Koch,11,Sacred Heart,21:32.21,FINISHED,milesplit,https://ky.milesplit.com/meets/486423/results?type=formatted
+2022-09-16,xc,,,Trinity / Valkyrie Invitational,Elite,5000,77,Samantha Koch,11,Sacred Heart,21:10.04,FINISHED,milesplit,https://ky.milesplit.com/meets/462003/results?type=formatted
+2022-09-03,xc,,,Ryle Invitational ,Varsity,5000,26,Samantha Koch,11,Sacred Heart,22:21.10,FINISHED,milesplit,https://ky.milesplit.com/meets/478729/results?type=formatted
+2022-08-27,xc,,,Tiger Run,Varsity,5000,51,Samantha Koch,11,Sacred Heart,21:35.92,FINISHED,milesplit,https://ky.milesplit.com/meets/484033/results?type=formatted
+2022-08-20,xc,,,Central Kentucky Run for the Gold,Varsity,5000,90,Samantha Koch,11,Sacred Heart,22:30.96,FINISHED,milesplit,https://ky.milesplit.com/meets/485983/results?type=formatted

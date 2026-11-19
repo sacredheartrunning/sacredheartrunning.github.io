@@ -1,25 +1,38 @@
-﻿date,sport,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
-2026-10-22,xc,Metro JV Regional XC presented by DC Timing,JV,5000,21,Hannah Abell,12,Sacred Heart,21:21.7,FINISHED,athletic.net,https://www.athletic.net/CrossCountry/meet/286720/results/1142183
-2026-10-10,xc,Haunted Woods Classic,JV,5000,7,Hannah Abell,12,Sacred Heart,22:03.00,FINISHED,milesplit,https://ky.milesplit.com/meets/766119/results?type=formatted
-2026-10-03,xc,Nike XC Town Twilight Invitational,JV Saturday Green,5000,15,Hannah Abell,12,Sacred Heart,22:01.30,FINISHED,milesplit,https://ky.milesplit.com/meets/787649/results?type=formatted
-2026-09-23,xc,"St. X XC Champions Series Meet 2 -JV, MS & ES",JV,5000,11,Hannah Abell,12,Sacred Heart,23:05.50,FINISHED,milesplit,https://ky.milesplit.com/meets/766785/results?type=formatted
-2026-09-19,xc,Trinity / Valkyrie Invitational,Junior/Senior,5000,16,Hannah Abell,12,Sacred Heart,22:55.40,FINISHED,milesplit,https://ky.milesplit.com/meets/755977/results?type=formatted
-2026-08-22,xc,STXXC Tiger Run 2026,Varsity,5000,98,Hannah Abell,12,Sacred Heart,22:47.64,FINISHED,milesplit,https://ky.milesplit.com/meets/771610-stxxc-tiger-run-2026/results/1313201/raw
-2026-08-08,xc,"ST X, SHA, Manual Alumni XC Meet",High School,3218.688,23,Hannah Abell,12,Sacred Heart,13:42.26,FINISHED,milesplit,https://ky.milesplit.com/meets/772654/results?type=formatted
-2025-10-23,xc,Metro JV Regional XC,JV,5000,13,Hannah Abell,11,Sacred Heart,21:14.31,FINISHED,milesplit,https://ky.milesplit.com/meets/715412/results?type=formatted
-2025-10-11,xc,Haunted Woods Classic,JV,5000,10,Hannah Abell,11,Sacred Heart,21:54.94,FINISHED,milesplit,https://ky.milesplit.com/meets/690388/results?type=formatted
-2025-10-03,xc,Nike XC Town Twilight Invitational,JV #1,5000,38,Hannah Abell,11,Sacred Heart,22:45.38,FINISHED,milesplit,https://ky.milesplit.com/meets/709341/results?type=formatted
-2025-09-27,xc,Hillbilly Run,JV,5000,5,Hannah Abell,11,Sacred Heart,21:54.75,FINISHED,milesplit,https://ky.milesplit.com/meets/694963/results?type=formatted
-2025-09-19,xc,Trinity / Valkyrie Invitational,Junior/Senior,5000,13,Hannah Abell,11,Sacred Heart,22:00.40,FINISHED,milesplit,https://ky.milesplit.com/meets/660251/results?type=formatted
-2025-09-10,xc,"St. X XC Champions Series Meet 1 -JV, MS & ES",JV,4000,4,Hannah Abell,11,Sacred Heart,18:25.42,FINISHED,milesplit,https://ky.milesplit.com/meets/696523/results?type=formatted
-2025-08-30,xc,STXXC Tiger Run,Varsity,5000,69,Hannah Abell,11,Sacred Heart,22:22.32,FINISHED,milesplit,https://ky.milesplit.com/meets/687593/results?type=formatted
-2024-10-12,xc,Haunted Woods Classic,Varsity,5000,85,Hannah Abell,10,Sacred Heart,23:31.25,FINISHED,milesplit,https://ky.milesplit.com/meets/618973/results?type=formatted
-2024-09-25,xc,St. X XC Champions Series Meet 2,JV,5000,5,Hannah Abell,10,Sacred Heart,23:22.13,FINISHED,milesplit,https://ky.milesplit.com/meets/626736/results?type=formatted
-2024-09-20,xc,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,53,Hannah Abell,10,Sacred Heart,24:30.02,FINISHED,milesplit,https://ky.milesplit.com/meets/598802/results?type=formatted
-2024-08-31,xc,Central Kentucky Run for the Gold,JV,5000,60,Hannah Abell,10,Sacred Heart,24:24.40,FINISHED,milesplit,https://ky.milesplit.com/meets/616960/results?type=formatted
-2024-08-24,xc,St Xavier Tiger Run,JV,5000,26,Hannah Abell,10,Sacred Heart,23:45.20,FINISHED,milesplit,https://ky.milesplit.com/meets/635352/results?type=formatted
-2023-09-29,xc,Louisville XC Classic,Open · Open,5000,111,Hannah Abell,9,Sacred Heart,27:15.90,FINISHED,milesplit,https://ky.milesplit.com/meets/515295/results?type=formatted
-2023-09-20,xc,St. X XC Champions Series Meet 2,JV,5000,15,Hannah Abell,9,Sacred Heart,25:21.80,FINISHED,milesplit,https://ky.milesplit.com/meets/561945/results?type=formatted
-2023-09-15,xc,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,75,Hannah Abell,9,Sacred Heart,26:31.10,FINISHED,milesplit,https://ky.milesplit.com/meets/525162/results?type=formatted
-2023-09-05,xc,SHA XC Newcomer @ Seneca Series Meet 2 - HS & MS ,Varsity,4000,14,Hannah Abell,9,Sacred Heart,22:35.05,FINISHED,milesplit,https://ky.milesplit.com/meets/562563/results?type=formatted
-2023-08-29,xc,SHA XC Newcomer @ Seneca Series Meet 1 - HS & MS,Varsity,4000,16,Hannah Abell,9,Sacred Heart,21:32.98,FINISHED,milesplit,https://ky.milesplit.com/meets/562562/results?type=formatted
+﻿date,sport,season_type,event_name,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
+2026-10-22,xc,,,Metro JV Regional XC presented by DC Timing,JV,5000,21,Hannah Abell,12,Sacred Heart,21:21.7,FINISHED,athletic.net,https://www.athletic.net/CrossCountry/meet/286720/results/1142183
+2026-10-10,xc,,,Haunted Woods Classic,JV,5000,7,Hannah Abell,12,Sacred Heart,22:03.00,FINISHED,milesplit,https://ky.milesplit.com/meets/766119/results?type=formatted
+2026-10-03,xc,,,Nike XC Town Twilight Invitational,JV Saturday Green,5000,15,Hannah Abell,12,Sacred Heart,22:01.30,FINISHED,milesplit,https://ky.milesplit.com/meets/787649/results?type=formatted
+2026-09-23,xc,,,"St. X XC Champions Series Meet 2 -JV, MS & ES",JV,5000,11,Hannah Abell,12,Sacred Heart,23:05.50,FINISHED,milesplit,https://ky.milesplit.com/meets/766785/results?type=formatted
+2026-09-19,xc,,,Trinity / Valkyrie Invitational,Junior/Senior,5000,16,Hannah Abell,12,Sacred Heart,22:55.40,FINISHED,milesplit,https://ky.milesplit.com/meets/755977/results?type=formatted
+2026-08-22,xc,,,STXXC Tiger Run 2026,Varsity,5000,98,Hannah Abell,12,Sacred Heart,22:47.64,FINISHED,milesplit,https://ky.milesplit.com/meets/771610-stxxc-tiger-run-2026/results/1313201/raw
+2026-08-08,xc,,,"ST X, SHA, Manual Alumni XC Meet",High School,3218.688,23,Hannah Abell,12,Sacred Heart,13:42.26,FINISHED,milesplit,https://ky.milesplit.com/meets/772654/results?type=formatted
+2026-05-05,track,Outdoor,800m,Metro JV Championships,Outdoor · 800m · JV,800,5,Hannah Abell,11,Sacred Heart,2:47.49,FINISHED,milesplit,https://ky.milesplit.com/meets/741237/results
+2026-04-28,track,Outdoor,800m,St. Xavier JV Meet 2,Outdoor · 800m · JV,800,10,Hannah Abell,11,Sacred Heart,2:42.33,FINISHED,milesplit,https://ky.milesplit.com/meets/741235/results
+2026-04-25,track,Outdoor,Mile,Brother Borgia/Coach Cooper Invitational,Outdoor · Mile · Varsity,1609.344,32,Hannah Abell,11,Sacred Heart,6:14.56,FINISHED,milesplit,https://ky.milesplit.com/meets/721285/results
+2026-04-13,track,Outdoor,800m,Sacred Heart HS All-Comers,Outdoor · 800m · High School,800,9,Hannah Abell,11,Sacred Heart,2:53.61,FINISHED,milesplit,https://ky.milesplit.com/meets/741215/results
+2025-10-23,xc,,,Metro JV Regional XC,JV,5000,13,Hannah Abell,11,Sacred Heart,21:14.31,FINISHED,milesplit,https://ky.milesplit.com/meets/715412/results?type=formatted
+2025-10-11,xc,,,Haunted Woods Classic,JV,5000,10,Hannah Abell,11,Sacred Heart,21:54.94,FINISHED,milesplit,https://ky.milesplit.com/meets/690388/results?type=formatted
+2025-10-03,xc,,,Nike XC Town Twilight Invitational,JV #1,5000,38,Hannah Abell,11,Sacred Heart,22:45.38,FINISHED,milesplit,https://ky.milesplit.com/meets/709341/results?type=formatted
+2025-09-27,xc,,,Hillbilly Run,JV,5000,5,Hannah Abell,11,Sacred Heart,21:54.75,FINISHED,milesplit,https://ky.milesplit.com/meets/694963/results?type=formatted
+2025-09-19,xc,,,Trinity / Valkyrie Invitational,Junior/Senior,5000,13,Hannah Abell,11,Sacred Heart,22:00.40,FINISHED,milesplit,https://ky.milesplit.com/meets/660251/results?type=formatted
+2025-09-10,xc,,,"St. X XC Champions Series Meet 1 -JV, MS & ES",JV,4000,4,Hannah Abell,11,Sacred Heart,18:25.42,FINISHED,milesplit,https://ky.milesplit.com/meets/696523/results?type=formatted
+2025-08-30,xc,,,STXXC Tiger Run,Varsity,5000,69,Hannah Abell,11,Sacred Heart,22:22.32,FINISHED,milesplit,https://ky.milesplit.com/meets/687593/results?type=formatted
+2025-04-22,track,Outdoor,800m,Sacred Heart Academy Limited Event HS & MS Meet,Outdoor · 800m · Varsity,800,4,Hannah Abell,10,Sacred Heart,2:50.63,FINISHED,milesplit,https://ky.milesplit.com/meets/655480/results
+2025-04-16,track,Outdoor,800m,St. X JV Series Meet 2,Outdoor · 800m · JV,800,3,Hannah Abell,10,Sacred Heart,2:50.95,FINISHED,milesplit,https://ky.milesplit.com/meets/689436/results
+2025-03-18,track,Outdoor,800m,St Xavier JV Mini Meet 1,Outdoor · 800m · JV,800,10,Hannah Abell,10,Sacred Heart,2:44.74,FINISHED,milesplit,https://ky.milesplit.com/meets/658423/results
+2025-02-12,track,Indoor,800m,JCPS HS Dev League Week 4,Indoor · 800m · High School,800,7,Hannah Abell,10,Sacred Heart,2:46.91,FINISHED,milesplit,https://ky.milesplit.com/meets/652645/results
+2025-02-07,track,Indoor,Mile,Eastern Indoors,Indoor · Mile · Open,1609.344,16,Hannah Abell,10,Sacred Heart,6:26.23,FINISHED,milesplit,https://ky.milesplit.com/meets/638834/results
+2024-10-12,xc,,,Haunted Woods Classic,Varsity,5000,85,Hannah Abell,10,Sacred Heart,23:31.25,FINISHED,milesplit,https://ky.milesplit.com/meets/618973/results?type=formatted
+2024-09-25,xc,,,St. X XC Champions Series Meet 2,JV,5000,5,Hannah Abell,10,Sacred Heart,23:22.13,FINISHED,milesplit,https://ky.milesplit.com/meets/626736/results?type=formatted
+2024-09-20,xc,,,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,53,Hannah Abell,10,Sacred Heart,24:30.02,FINISHED,milesplit,https://ky.milesplit.com/meets/598802/results?type=formatted
+2024-08-31,xc,,,Central Kentucky Run for the Gold,JV,5000,60,Hannah Abell,10,Sacred Heart,24:24.40,FINISHED,milesplit,https://ky.milesplit.com/meets/616960/results?type=formatted
+2024-08-24,xc,,,St Xavier Tiger Run,JV,5000,26,Hannah Abell,10,Sacred Heart,23:45.20,FINISHED,milesplit,https://ky.milesplit.com/meets/635352/results?type=formatted
+2024-05-09,track,Outdoor,1600m,Louisville Area JV Championship,Outdoor · 1600m · JV,1600,6,Hannah Abell,9,Sacred Heart,6:32.59,FINISHED,milesplit,https://ky.milesplit.com/meets/595229/results
+2024-03-26,track,Outdoor,800m,SHA Limited Event HS & MS Night Meet 2,Outdoor · 800m · Varsity,800,6,Hannah Abell,9,Sacred Heart,2:55.34,FINISHED,milesplit,https://ky.milesplit.com/meets/591205/results
+2024-03-20,track,Outdoor,1600m,St Xavier All-Comers 1,Outdoor · 1600m · High School,1600,6,Hannah Abell,9,Sacred Heart,6:34.77,FINISHED,milesplit,https://ky.milesplit.com/meets/593509/results
+2024-03-12,track,Outdoor,1600m,SHA Limited Event HS & MS Night,Outdoor · 1600m · Varsity,1600,5,Hannah Abell,9,Sacred Heart,6:27.35,FINISHED,milesplit,https://ky.milesplit.com/meets/589049/results
+2023-09-29,xc,,,Louisville XC Classic,Open · Open,5000,111,Hannah Abell,9,Sacred Heart,27:15.90,FINISHED,milesplit,https://ky.milesplit.com/meets/515295/results?type=formatted
+2023-09-20,xc,,,St. X XC Champions Series Meet 2,JV,5000,15,Hannah Abell,9,Sacred Heart,25:21.80,FINISHED,milesplit,https://ky.milesplit.com/meets/561945/results?type=formatted
+2023-09-15,xc,,,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,75,Hannah Abell,9,Sacred Heart,26:31.10,FINISHED,milesplit,https://ky.milesplit.com/meets/525162/results?type=formatted
+2023-09-05,xc,,,SHA XC Newcomer @ Seneca Series Meet 2 - HS & MS ,Varsity,4000,14,Hannah Abell,9,Sacred Heart,22:35.05,FINISHED,milesplit,https://ky.milesplit.com/meets/562563/results?type=formatted
+2023-08-29,xc,,,SHA XC Newcomer @ Seneca Series Meet 1 - HS & MS,Varsity,4000,16,Hannah Abell,9,Sacred Heart,21:32.98,FINISHED,milesplit,https://ky.milesplit.com/meets/562562/results?type=formatted

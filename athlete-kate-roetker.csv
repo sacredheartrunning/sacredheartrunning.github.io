@@ -1,5 +1,17 @@
-﻿date,sport,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
-2026-09-26,xc,Palatine Invite - Meet of Champions,JV,4828.032,67,Kate Roetker,11,Sacred Heart,21:16.10,FINISHED,milesplit,https://ky.milesplit.com/meets/776744/results?type=formatted
-2026-09-19,xc,Trinity / Valkyrie Invitational,Junior/Senior,5000,11,Kate Roetker,11,Sacred Heart,22:39.10,FINISHED,milesplit,https://ky.milesplit.com/meets/755977/results?type=formatted
-2026-08-22,xc,STXXC Tiger Run 2026,JV,5000,24,Kate Roetker,11,Sacred Heart,23:31.04,FINISHED,milesplit,https://ky.milesplit.com/meets/771610-stxxc-tiger-run-2026/results/1313201/raw
-2026-08-08,xc,"ST X, SHA, Manual Alumni XC Meet",High School,3218.688,30,Kate Roetker,11,Sacred Heart,14:04.23,FINISHED,milesplit,https://ky.milesplit.com/meets/772654/results?type=formatted
+﻿date,sport,season_type,event_name,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
+2026-09-26,xc,,,Palatine Invite - Meet of Champions,JV,4828.032,67,Kate Roetker,11,Sacred Heart,21:16.10,FINISHED,milesplit,https://ky.milesplit.com/meets/776744/results?type=formatted
+2026-09-19,xc,,,Trinity / Valkyrie Invitational,Junior/Senior,5000,11,Kate Roetker,11,Sacred Heart,22:39.10,FINISHED,milesplit,https://ky.milesplit.com/meets/755977/results?type=formatted
+2026-08-22,xc,,,STXXC Tiger Run 2026,JV,5000,24,Kate Roetker,11,Sacred Heart,23:31.04,FINISHED,milesplit,https://ky.milesplit.com/meets/771610-stxxc-tiger-run-2026/results/1313201/raw
+2026-08-08,xc,,,"ST X, SHA, Manual Alumni XC Meet",High School,3218.688,30,Kate Roetker,11,Sacred Heart,14:04.23,FINISHED,milesplit,https://ky.milesplit.com/meets/772654/results?type=formatted
+2026-04-28,track,Outdoor,800m,St. Xavier JV Meet 2,Outdoor · 800m · JV,800,11,Kate Roetker,10,Sacred Heart,2:42.77,FINISHED,milesplit,https://ky.milesplit.com/meets/741235/results
+2026-04-22,track,Outdoor,800m,AHS JV Mini-Meet,Outdoor · 800m · JV,800,11,Kate Roetker,10,Sacred Heart,2:48.93,FINISHED,milesplit,https://ky.milesplit.com/meets/741226/results
+2026-04-13,track,Outdoor,800m,Sacred Heart HS All-Comers,Outdoor · 800m · High School,800,6,Kate Roetker,10,Sacred Heart,2:42.95,FINISHED,milesplit,https://ky.milesplit.com/meets/741215/results
+2026-03-25,track,Outdoor,800m,AOC Distance Night,Outdoor · 800m · Varsity,800,14,Kate Roetker,10,Sacred Heart,2:43.90,FINISHED,milesplit,https://ky.milesplit.com/meets/719459/results
+2026-01-17,track,Indoor,800m,Border Battle,Indoor · 800m · High School,800,9,Kate Roetker,10,Sacred Heart,2:49.35,FINISHED,milesplit,https://ky.milesplit.com/meets/709527/results
+2025-04-22,track,Outdoor,800m,Sacred Heart Academy Limited Event HS & MS Meet,Outdoor · 800m · Varsity,800,3,Kate Roetker,9,Sacred Heart,2:42.72,FINISHED,milesplit,https://ky.milesplit.com/meets/655480/results
+2025-04-16,track,Outdoor,1600m,St. X JV Series Meet 2,Outdoor · 1600m · JV,1600,9,Kate Roetker,9,Sacred Heart,6:26.06,FINISHED,milesplit,https://ky.milesplit.com/meets/689436/results
+2025-04-12,track,Outdoor,800m,Johnny Conn Invitational,Outdoor · 800m · Varsity,800,29,Kate Roetker,9,Sacred Heart,2:43.56,FINISHED,milesplit,https://ky.milesplit.com/meets/634109/results
+2025-03-27,track,Outdoor,800m,Ballard Quad TF Meet 2,Outdoor · 800m · JV,800,8,Kate Roetker,9,Sacred Heart,2:48.31,FINISHED,milesplit,https://ky.milesplit.com/meets/656464/results
+2025-03-22,track,Outdoor,800m,OC Kick-Off Classic,Outdoor · 800m · Varsity,800,15,Kate Roetker,9,Sacred Heart,2:40.23,FINISHED,milesplit,https://ky.milesplit.com/meets/639087/results
+2025-03-18,track,Outdoor,800m,St Xavier JV Mini Meet 1,Outdoor · 800m · JV,800,6,Kate Roetker,9,Sacred Heart,2:38.88,FINISHED,milesplit,https://ky.milesplit.com/meets/658423/results
+2025-02-12,track,Indoor,800m,JCPS HS Dev League Week 4,Indoor · 800m · High School,800,6,Kate Roetker,9,Sacred Heart,2:46.75,FINISHED,milesplit,https://ky.milesplit.com/meets/652645/results

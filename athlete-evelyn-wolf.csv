@@ -1,19 +1,27 @@
-﻿date,sport,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
-2026-11-07,track,Lloyd White Distance Festival,Varsity,3200,25,Evelyn Wolf,10,Sacred Heart,11:38.89,FINISHED,athletic.live,https://live.dcracetiming.com/meets/80264/events/individual/2942954
-2026-10-31,xc,2026 KHSAA State Cross Country Championships,Class 3A Varsity,5000,29,Evelyn Wolf,,Sacred Heart,19:26.59,FINISHED,milesplit,https://milesplit.live/meets/774035/events/1/results/F/F
-2026-10-24,xc,KHSAA Region 4 Class 3A 2026,Varsity,5000,10,Evelyn Wolf,10,Sacred Heart,19:23.94,FINISHED,milesplit,https://ky.milesplit.com/meets/774043-khsaa-region-4-class-3a-2026/results?type=formatted&event=5000m&gender=Girls&division=Varsity
-2026-10-10,xc,Haunted Woods Classic,Varsity,5000,14,Evelyn Wolf,10,Sacred Heart,20:11.80,FINISHED,milesplit,https://ky.milesplit.com/meets/766119/results?type=formatted
-2026-10-03,xc,Nike XC Town Twilight Invitational,Championship,5000,173,Evelyn Wolf,10,Sacred Heart,19:56.90,FINISHED,milesplit,https://ky.milesplit.com/meets/787649/results?type=formatted
-2026-09-26,xc,Palatine Invite - Meet of Champions,Varsity,4828.032,79,Evelyn Wolf,10,Sacred Heart,19:21.60,FINISHED,milesplit,https://ky.milesplit.com/meets/776744/results?type=formatted
-2026-09-19,xc,Trinity / Valkyrie Invitational,Championship,5000,70,Evelyn Wolf,10,Sacred Heart,20:12.83,FINISHED,milesplit,https://ky.milesplit.com/meets/755977/results?type=formatted
-2026-09-05,xc,Ryle Invite,Varsity,5000,14,Evelyn Wolf,10,Sacred Heart,21:08.57,FINISHED,milesplit,https://ky.milesplit.com/meets/755559/results?type=formatted
-2026-08-22,xc,STXXC Tiger Run 2026,Varsity,5000,34,Evelyn Wolf,10,Sacred Heart,20:27.80,FINISHED,milesplit,https://ky.milesplit.com/meets/771610-stxxc-tiger-run-2026/results/1313201/raw
-2026-08-08,xc,"ST X, SHA, Manual Alumni XC Meet",High School,3218.688,10,Evelyn Wolf,10,Sacred Heart,12:37.52,FINISHED,milesplit,https://ky.milesplit.com/meets/772654/results?type=formatted
-2025-11-22,xc,Nike Cross Nationals Southeast Regional,Invite 1,5000,115,Evelyn Wolf,9,Sacred Heart,20:37.60,FINISHED,milesplit,https://ky.milesplit.com/meets/715381/results?type=formatted
-2025-11-01,xc,2025 KHSAA State Cross Country Championships,3A,5000,71,Evelyn Wolf,9,Sacred Heart,20:47.50,FINISHED,milesplit,https://ky.milesplit.com/meets/711786/results?type=formatted
-2025-10-23,xc,Metro JV Regional XC,JV,5000,4,Evelyn Wolf,9,Sacred Heart,20:27.60,FINISHED,milesplit,https://ky.milesplit.com/meets/715412/results?type=formatted
-2025-10-11,xc,Haunted Woods Classic,Varsity,5000,23,Evelyn Wolf,9,Sacred Heart,20:48.69,FINISHED,milesplit,https://ky.milesplit.com/meets/690388/results?type=formatted
-2025-10-03,xc,Nike XC Town Twilight Invitational,Championship,5000,225,Evelyn Wolf,9,Sacred Heart,20:38.33,FINISHED,milesplit,https://ky.milesplit.com/meets/709341/results?type=formatted
-2025-09-27,xc,Hillbilly Run,Varsity,5000,38,Evelyn Wolf,9,Sacred Heart,21:20.95,FINISHED,milesplit,https://ky.milesplit.com/meets/694963/results?type=formatted
-2025-09-19,xc,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,4,Evelyn Wolf,9,Sacred Heart,21:10.80,FINISHED,milesplit,https://ky.milesplit.com/meets/660251/results?type=formatted
-2025-08-30,xc,STXXC Tiger Run,JV,5000,5,Evelyn Wolf,9,Sacred Heart,21:17.15,FINISHED,milesplit,https://ky.milesplit.com/meets/687593/results?type=formatted
+﻿date,sport,season_type,event_name,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
+2026-11-07,track,,,Lloyd White Distance Festival,Varsity,3200,25,Evelyn Wolf,10,Sacred Heart,11:38.89,FINISHED,athletic.live,https://live.dcracetiming.com/meets/80264/events/individual/2942954
+2026-10-31,xc,,,2026 KHSAA State Cross Country Championships,Class 3A Varsity,5000,29,Evelyn Wolf,,Sacred Heart,19:26.59,FINISHED,milesplit,https://milesplit.live/meets/774035/events/1/results/F/F
+2026-10-24,xc,,,KHSAA Region 4 Class 3A 2026,Varsity,5000,10,Evelyn Wolf,10,Sacred Heart,19:23.94,FINISHED,milesplit,https://ky.milesplit.com/meets/774043-khsaa-region-4-class-3a-2026/results?type=formatted&event=5000m&gender=Girls&division=Varsity
+2026-10-10,xc,,,Haunted Woods Classic,Varsity,5000,14,Evelyn Wolf,10,Sacred Heart,20:11.80,FINISHED,milesplit,https://ky.milesplit.com/meets/766119/results?type=formatted
+2026-10-03,xc,,,Nike XC Town Twilight Invitational,Championship,5000,173,Evelyn Wolf,10,Sacred Heart,19:56.90,FINISHED,milesplit,https://ky.milesplit.com/meets/787649/results?type=formatted
+2026-09-26,xc,,,Palatine Invite - Meet of Champions,Varsity,4828.032,79,Evelyn Wolf,10,Sacred Heart,19:21.60,FINISHED,milesplit,https://ky.milesplit.com/meets/776744/results?type=formatted
+2026-09-19,xc,,,Trinity / Valkyrie Invitational,Championship,5000,70,Evelyn Wolf,10,Sacred Heart,20:12.83,FINISHED,milesplit,https://ky.milesplit.com/meets/755977/results?type=formatted
+2026-09-05,xc,,,Ryle Invite,Varsity,5000,14,Evelyn Wolf,10,Sacred Heart,21:08.57,FINISHED,milesplit,https://ky.milesplit.com/meets/755559/results?type=formatted
+2026-08-22,xc,,,STXXC Tiger Run 2026,Varsity,5000,34,Evelyn Wolf,10,Sacred Heart,20:27.80,FINISHED,milesplit,https://ky.milesplit.com/meets/771610-stxxc-tiger-run-2026/results/1313201/raw
+2026-08-08,xc,,,"ST X, SHA, Manual Alumni XC Meet",High School,3218.688,10,Evelyn Wolf,10,Sacred Heart,12:37.52,FINISHED,milesplit,https://ky.milesplit.com/meets/772654/results?type=formatted
+2026-05-12,track,Outdoor,3200m,Class 3A Region 4,Outdoor · 3200m · High School,3200,9,Evelyn Wolf,9,Sacred Heart,12:23.59,FINISHED,milesplit,https://ky.milesplit.com/meets/751524/results
+2026-05-08,track,Outdoor,1600m,Metro Louisville Freshman Championships,Outdoor · 1600m · Freshman,1600,2,Evelyn Wolf,9,Sacred Heart,5:58.74,FINISHED,milesplit,https://ky.milesplit.com/meets/741240/results
+2026-04-30,track,Outdoor,3200m,Oldham County Sundown,Outdoor · 3200m · Varsity,3200,4,Evelyn Wolf,9,Sacred Heart,12:37.16,FINISHED,milesplit,https://ky.milesplit.com/meets/697509/results
+2026-04-28,track,Outdoor,1600m,St. Xavier JV Meet 2,Outdoor · 1600m · JV,1600,3,Evelyn Wolf,9,Sacred Heart,5:52.02,FINISHED,milesplit,https://ky.milesplit.com/meets/741235/results
+2026-04-25,track,Outdoor,3200m,Brother Borgia/Coach Cooper Invitational,Outdoor · 3200m · Varsity,3200,7,Evelyn Wolf,9,Sacred Heart,12:49.15,FINISHED,milesplit,https://ky.milesplit.com/meets/721285/results
+2026-04-13,track,Outdoor,1600m,Sacred Heart HS All-Comers,Outdoor · 1600m · High School,1600,1,Evelyn Wolf,9,Sacred Heart,5:49.66,FINISHED,milesplit,https://ky.milesplit.com/meets/741215/results
+2026-03-31,track,Outdoor,1600m,St X JV Meet 1,Outdoor · 1600m · JV,1600,3,Evelyn Wolf,9,Sacred Heart,6:03.60,FINISHED,milesplit,https://ky.milesplit.com/meets/729588/results
+2026-03-25,track,Outdoor,3200m,AOC Distance Night,Outdoor · 3200m · Varsity,3200,2,Evelyn Wolf,9,Sacred Heart,12:49.54,FINISHED,milesplit,https://ky.milesplit.com/meets/719459/results
+2025-11-22,xc,,,Nike Cross Nationals Southeast Regional,Invite 1,5000,115,Evelyn Wolf,9,Sacred Heart,20:37.60,FINISHED,milesplit,https://ky.milesplit.com/meets/715381/results?type=formatted
+2025-11-01,xc,,,2025 KHSAA State Cross Country Championships,3A,5000,71,Evelyn Wolf,9,Sacred Heart,20:47.50,FINISHED,milesplit,https://ky.milesplit.com/meets/711786/results?type=formatted
+2025-10-23,xc,,,Metro JV Regional XC,JV,5000,4,Evelyn Wolf,9,Sacred Heart,20:27.60,FINISHED,milesplit,https://ky.milesplit.com/meets/715412/results?type=formatted
+2025-10-11,xc,,,Haunted Woods Classic,Varsity,5000,23,Evelyn Wolf,9,Sacred Heart,20:48.69,FINISHED,milesplit,https://ky.milesplit.com/meets/690388/results?type=formatted
+2025-10-03,xc,,,Nike XC Town Twilight Invitational,Championship,5000,225,Evelyn Wolf,9,Sacred Heart,20:38.33,FINISHED,milesplit,https://ky.milesplit.com/meets/709341/results?type=formatted
+2025-09-27,xc,,,Hillbilly Run,Varsity,5000,38,Evelyn Wolf,9,Sacred Heart,21:20.95,FINISHED,milesplit,https://ky.milesplit.com/meets/694963/results?type=formatted
+2025-09-19,xc,,,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,4,Evelyn Wolf,9,Sacred Heart,21:10.80,FINISHED,milesplit,https://ky.milesplit.com/meets/660251/results?type=formatted
+2025-08-30,xc,,,STXXC Tiger Run,JV,5000,5,Evelyn Wolf,9,Sacred Heart,21:17.15,FINISHED,milesplit,https://ky.milesplit.com/meets/687593/results?type=formatted

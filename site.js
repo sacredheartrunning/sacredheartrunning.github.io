@@ -15,7 +15,18 @@ function filterHome() {
   const season = document.getElementById('season').value;
   const search = document.getElementById('athleteSearch').value.trim().toLowerCase();
   let count = 0;
-  document.querySelectorAll('.meet-year').forEach(el => el.hidden = season !== 'all' && el.dataset.year !== season);
+  const sport = document.querySelector('input[name="meetSport"]:checked').value;
+  let meetCount = 0;
+  document.querySelectorAll('.meet-year').forEach(year => {
+    let visible = 0;
+    year.querySelectorAll('.meet-item').forEach(meet => {
+      meet.hidden = (season !== 'all' && year.dataset.year !== season) || (sport !== 'all' && meet.dataset.sport !== sport);
+      if (!meet.hidden) visible++;
+    });
+    year.hidden = visible === 0;
+    meetCount += visible;
+  });
+  document.getElementById('noMeets').hidden = meetCount !== 0;
   cards.querySelectorAll('.athlete-card').forEach(el => {
     el.hidden = !el.dataset.name.includes(search) || (season !== 'all' && !el.dataset.seasons.split(' ').includes(season));
     if (!el.hidden) count++;
@@ -24,12 +35,14 @@ function filterHome() {
   document.getElementById('noAthletes').hidden = count !== 0;
 }
 if (cards) {
+  document.querySelectorAll('input[name="meetSport"]').forEach(input => input.addEventListener('change',filterHome));
   document.getElementById('season').addEventListener('change',filterHome);
   document.getElementById('athleteSearch').addEventListener('input',filterHome);
   document.getElementById('athleteSort').addEventListener('change',event => {
     const key = event.target.value;
     [...cards.children].sort((a,b) => key === 'name' ? a.dataset.name.localeCompare(b.dataset.name) : Number(a.dataset[key])-Number(b.dataset[key]) || a.dataset.name.localeCompare(b.dataset.name)).forEach(el => cards.appendChild(el));
   });
+  filterHome();
 }
 document.getElementById('homeOnly')?.addEventListener('change',event => document.querySelectorAll('tr.other').forEach(row=>row.hidden=event.target.checked));
 document.querySelectorAll('.tab').forEach(button => button.addEventListener('click',()=>{

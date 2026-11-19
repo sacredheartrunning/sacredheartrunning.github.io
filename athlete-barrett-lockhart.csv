@@ -1,37 +1,68 @@
-﻿date,sport,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
-2024-11-23,xc,Nike Cross Nationals Southeast Regional,Invitational · Open,5000,22,Barrett Lockhart,12,Sacred Heart,19:13.73,FINISHED,milesplit,https://ky.milesplit.com/meets/643403/results?type=formatted
-2024-11-02,xc,KHSAA State Cross Country Championships,3A,5000,31,Barrett Lockhart,12,Sacred Heart,20:04.35,FINISHED,milesplit,https://ky.milesplit.com/meets/627923/results?type=formatted
-2024-10-26,xc,KHSAA Region 4 Class 3A,Varsity,5000,8,Barrett Lockhart,12,Sacred Heart,18:53.30,FINISHED,milesplit,https://ky.milesplit.com/meets/642496/results?type=formatted
-2024-10-12,xc,Haunted Woods Classic,Varsity,5000,8,Barrett Lockhart,12,Sacred Heart,19:14.78,FINISHED,milesplit,https://ky.milesplit.com/meets/618973/results?type=formatted
-2024-10-04,xc,Louisville XC Classic,Invitational,5000,16,Barrett Lockhart,12,Sacred Heart,19:57.90,FINISHED,milesplit,https://ky.milesplit.com/meets/579413/results?type=formatted
-2024-09-20,xc,Trinity / Valkyrie Invitational,Seeded,5000,43,Barrett Lockhart,12,Sacred Heart,19:37.62,FINISHED,milesplit,https://ky.milesplit.com/meets/598802/results?type=formatted
-2024-09-13,xc,The Southern Showcase - Powered by Huntsville High School,Championship,5000,49,Barrett Lockhart,12,Sacred Heart,19:57.45,FINISHED,milesplit,https://ky.milesplit.com/meets/582631/results?type=formatted
-2024-08-31,xc,Central Kentucky Run for the Gold,Varsity,5000,15,Barrett Lockhart,12,Sacred Heart,19:27.10,FINISHED,milesplit,https://ky.milesplit.com/meets/616960/results?type=formatted
-2024-08-24,xc,St Xavier Tiger Run,Varsity,5000,119,Barrett Lockhart,12,Sacred Heart,23:40.01,FINISHED,milesplit,https://ky.milesplit.com/meets/635352/results?type=formatted
-2023-10-28,xc,KHSAA State Cross Country Championships,Varsity,5000,51,Barrett Lockhart,11,Sacred Heart,20:46.91,FINISHED,milesplit,https://ky.milesplit.com/meets/572980/results?type=formatted
-2023-10-21,xc,KHSAA Region 4 Class 3A,Varsity,5000,17,Barrett Lockhart,11,Sacred Heart,20:00.49,FINISHED,milesplit,https://ky.milesplit.com/meets/575245/results?type=formatted
-2023-10-03,xc,KTCCCA High School Meet of Champions,High School,5000,15,Barrett Lockhart,11,Sacred Heart,21:26.14,FINISHED,milesplit,https://ky.milesplit.com/meets/566955/results?type=formatted
-2023-09-29,xc,Louisville XC Classic,Invitational,5000,42,Barrett Lockhart,11,Sacred Heart,21:16.70,FINISHED,milesplit,https://ky.milesplit.com/meets/515295/results?type=formatted
-2023-09-23,xc,Midwest Catholic XC Championships,Championship,5000,11,Barrett Lockhart,11,Sacred Heart,20:04.90,FINISHED,milesplit,https://ky.milesplit.com/meets/520427/results?type=formatted
-2023-09-15,xc,Trinity / Valkyrie Invitational,Seeded,5000,61,Barrett Lockhart,11,Sacred Heart,19:49.70,FINISHED,milesplit,https://ky.milesplit.com/meets/525162/results?type=formatted
-2023-09-02,xc,City Auto MEMPHIS TWILIGHT XC CLASSIC,Varsity,5000,31,Barrett Lockhart,11,Sacred Heart,20:36.29,FINISHED,milesplit,https://ky.milesplit.com/meets/525153/results?type=formatted
-2023-08-26,xc,STXXC Tiger Run,Varsity,5000,26,Barrett Lockhart,11,Sacred Heart,20:31.03,FINISHED,milesplit,https://ky.milesplit.com/meets/561943/results?type=formatted
-2023-08-19,xc,Central Kentucky Run for the Gold,Varsity,5000,26,Barrett Lockhart,11,Sacred Heart,19:57.02,FINISHED,milesplit,https://ky.milesplit.com/meets/556928/results?type=formatted
-2022-10-28,xc,KHSAA State Cross Country Championships,3A,5000,28,Barrett Lockhart,10,Sacred Heart,19:42.80,FINISHED,milesplit,https://ky.milesplit.com/meets/496177/results?type=formatted
-2022-10-22,xc,KHSAA Region 4 Class 3A,Varsity,5000,11,Barrett Lockhart,10,Sacred Heart,19:40.99,FINISHED,milesplit,https://ky.milesplit.com/meets/502368/results?type=formatted
-2022-10-14,xc,KTCCCA Meet of Champions ,Varsity,5000,10,Barrett Lockhart,10,Sacred Heart,20:30.53,FINISHED,milesplit,https://ky.milesplit.com/meets/496752/results?type=formatted
-2022-09-24,xc,Hillbilly Run,Varsity,5000,15,Barrett Lockhart,10,Sacred Heart,20:19.06,FINISHED,milesplit,https://ky.milesplit.com/meets/486423/results?type=formatted
-2022-09-16,xc,Trinity / Valkyrie Invitational,Elite,5000,49,Barrett Lockhart,10,Sacred Heart,20:25.67,FINISHED,milesplit,https://ky.milesplit.com/meets/462003/results?type=formatted
-2022-09-03,xc,Ryle Invitational ,Varsity,5000,9,Barrett Lockhart,10,Sacred Heart,21:00.00,FINISHED,milesplit,https://ky.milesplit.com/meets/478729/results?type=formatted
-2022-08-27,xc,Tiger Run,Varsity,5000,15,Barrett Lockhart,10,Sacred Heart,20:01.06,FINISHED,milesplit,https://ky.milesplit.com/meets/484033/results?type=formatted
-2022-08-20,xc,Central Kentucky Run for the Gold,Varsity,5000,38,Barrett Lockhart,10,Sacred Heart,20:42.99,FINISHED,milesplit,https://ky.milesplit.com/meets/485983/results?type=formatted
-2021-10-29,xc,KHSAA State Cross Country Championships,Varsity,5000,48,Barrett Lockhart,9,Sacred Heart,21:02.20,FINISHED,milesplit,https://ky.milesplit.com/meets/447729/results?type=formatted
-2021-10-23,xc,KHSAA Region 4 Class AAA,Varsity,5000,15,Barrett Lockhart,9,Sacred Heart,20:00.10,FINISHED,milesplit,https://ky.milesplit.com/meets/447742/results?type=formatted
-2021-10-16,xc,KTCCCA Meet of Champions,3A,5000,9,Barrett Lockhart,9,Sacred Heart,21:00.82,FINISHED,milesplit,https://ky.milesplit.com/meets/436799/results?type=formatted
-2021-10-09,xc,Haunted Woods Classic,Varsity,5000,30,Barrett Lockhart,9,Sacred Heart,20:35.89,FINISHED,milesplit,https://ky.milesplit.com/meets/420583/results?type=formatted
-2021-10-02,xc,Great American XC Festival,Race of Champions,5000,113,Barrett Lockhart,9,Sacred Heart,20:38.50,FINISHED,milesplit,https://ky.milesplit.com/meets/437655/results?type=formatted
-2021-09-25,xc,Midwest Catholic XC Championships,Championship,5000,30,Barrett Lockhart,9,Sacred Heart,20:57.30,FINISHED,milesplit,https://ky.milesplit.com/meets/438287/results?type=formatted
-2021-09-17,xc,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,3,Barrett Lockhart,9,Sacred Heart,22:10.15,FINISHED,milesplit,https://ky.milesplit.com/meets/426182/results?type=formatted
-2021-09-10,xc,Rumble Through the Jungle,JV,5000,5,Barrett Lockhart,9,Sacred Heart,21:59.03,FINISHED,milesplit,https://ky.milesplit.com/meets/420062/results?type=formatted
-2021-09-10,xc,Rumble Through the Jungle,Varsity,5000,34,Barrett Lockhart,9,Sacred Heart,21:10.30,FINISHED,milesplit,https://ky.milesplit.com/meets/420062/results?type=formatted
-2021-08-28,xc,Tiger Run,Division B,5000,8,Barrett Lockhart,9,Sacred Heart,22:12.14,FINISHED,milesplit,https://ky.milesplit.com/meets/430947/results?type=formatted
+﻿date,sport,season_type,event_name,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
+2025-05-10,track,Outdoor,3200m,Metro Meet of Champions,Outdoor · 3200m · Varsity,3200,1,Barrett Lockhart,12,Sacred Heart,11:20.30,FINISHED,milesplit,https://ky.milesplit.com/meets/692790/results
+2025-05-10,track,Outdoor,800m,Metro Meet of Champions,Outdoor · 800m · Varsity,800,4,Barrett Lockhart,12,Sacred Heart,2:23.18,FINISHED,milesplit,https://ky.milesplit.com/meets/692790/results
+2025-05-03,track,Outdoor,3200m,Run for the Roses 3200,Outdoor · 3200m · Varsity,3200,2,Barrett Lockhart,12,Sacred Heart,11:20.30,FINISHED,milesplit,https://ky.milesplit.com/meets/641769/results
+2025-04-30,track,Outdoor,800m,St X JV Series Meet 3,Outdoor · 800m · JV,800,1,Barrett Lockhart,12,Sacred Heart,2:26.42,FINISHED,milesplit,https://ky.milesplit.com/meets/686307/results
+2025-04-26,track,Outdoor,Mile,Brother Borgia Coach Cooper Invitational,Outdoor · Mile · Varsity,1609.344,8,Barrett Lockhart,12,Sacred Heart,5:21.76,FINISHED,milesplit,https://ky.milesplit.com/meets/663643/results
+2025-04-19,track,Outdoor,Mile,Eastern Relays,Outdoor · Mile · Invitational,1609.344,17,Barrett Lockhart,12,Sacred Heart,5:22.08,FINISHED,milesplit,https://ky.milesplit.com/meets/638835/results
+2025-04-12,track,Outdoor,1600m,Johnny Conn Invitational,Outdoor · 1600m · Varsity,1600,8,Barrett Lockhart,12,Sacred Heart,5:22.09,FINISHED,milesplit,https://ky.milesplit.com/meets/634109/results
+2025-03-22,track,Outdoor,800m,OC Kick-Off Classic,Outdoor · 800m · Varsity,800,4,Barrett Lockhart,12,Sacred Heart,2:30.00,FINISHED,milesplit,https://ky.milesplit.com/meets/639087/results
+2025-03-18,track,Outdoor,800m,St Xavier JV Mini Meet 1,Outdoor · 800m · JV,800,2,Barrett Lockhart,12,Sacred Heart,2:29.02,FINISHED,milesplit,https://ky.milesplit.com/meets/658423/results
+2025-03-06,track,Indoor,1600m,KHSAA Indoor Track & Field State Championships ,Indoor · 1600m · 3A,1600,13,Barrett Lockhart,12,Sacred Heart,5:21.53,FINISHED,milesplit,https://ky.milesplit.com/meets/652433/results
+2025-02-23,track,Indoor,800m,High School Classic,Indoor · 800m · High School,800,11,Barrett Lockhart,12,Sacred Heart,2:28.18,FINISHED,milesplit,https://ky.milesplit.com/meets/640220/results
+2025-02-08,track,Indoor,Mile,Eastern Indoors,Indoor · Mile · Invitational,1609.344,37,Barrett Lockhart,12,Sacred Heart,5:20.02,FINISHED,milesplit,https://ky.milesplit.com/meets/638834/results
+2024-11-23,xc,,,Nike Cross Nationals Southeast Regional,Invitational · Open,5000,22,Barrett Lockhart,12,Sacred Heart,19:13.73,FINISHED,milesplit,https://ky.milesplit.com/meets/643403/results?type=formatted
+2024-11-16,track,Outdoor,3200m,Lloyd White Memorial Distance Festival,Outdoor · 3200m · Varsity,3200,32,Barrett Lockhart,12,Sacred Heart,11:39.20,FINISHED,milesplit,https://ky.milesplit.com/meets/647345/results
+2024-11-02,xc,,,KHSAA State Cross Country Championships,3A,5000,31,Barrett Lockhart,12,Sacred Heart,20:04.35,FINISHED,milesplit,https://ky.milesplit.com/meets/627923/results?type=formatted
+2024-10-26,xc,,,KHSAA Region 4 Class 3A,Varsity,5000,8,Barrett Lockhart,12,Sacred Heart,18:53.30,FINISHED,milesplit,https://ky.milesplit.com/meets/642496/results?type=formatted
+2024-10-12,xc,,,Haunted Woods Classic,Varsity,5000,8,Barrett Lockhart,12,Sacred Heart,19:14.78,FINISHED,milesplit,https://ky.milesplit.com/meets/618973/results?type=formatted
+2024-10-04,xc,,,Louisville XC Classic,Invitational,5000,16,Barrett Lockhart,12,Sacred Heart,19:57.90,FINISHED,milesplit,https://ky.milesplit.com/meets/579413/results?type=formatted
+2024-09-20,xc,,,Trinity / Valkyrie Invitational,Seeded,5000,43,Barrett Lockhart,12,Sacred Heart,19:37.62,FINISHED,milesplit,https://ky.milesplit.com/meets/598802/results?type=formatted
+2024-09-13,xc,,,The Southern Showcase - Powered by Huntsville High School,Championship,5000,49,Barrett Lockhart,12,Sacred Heart,19:57.45,FINISHED,milesplit,https://ky.milesplit.com/meets/582631/results?type=formatted
+2024-08-31,xc,,,Central Kentucky Run for the Gold,Varsity,5000,15,Barrett Lockhart,12,Sacred Heart,19:27.10,FINISHED,milesplit,https://ky.milesplit.com/meets/616960/results?type=formatted
+2024-08-24,xc,,,St Xavier Tiger Run,Varsity,5000,119,Barrett Lockhart,12,Sacred Heart,23:40.01,FINISHED,milesplit,https://ky.milesplit.com/meets/635352/results?type=formatted
+2024-05-20,track,Outdoor,1600m,Class 3A Region 4,Outdoor · 1600m · Varsity,1600,6,Barrett Lockhart,11,Sacred Heart,5:38.01,FINISHED,milesplit,https://ky.milesplit.com/meets/615734/results
+2024-05-15,track,Outdoor,800m,Louisville Meet of Champions,Outdoor · 800m · Varsity,800,11,Barrett Lockhart,11,Sacred Heart,2:30.14,FINISHED,milesplit,https://ky.milesplit.com/meets/583135/results
+2024-04-27,track,Outdoor,800m,Brother Borgia/Coach Cooper Invitational,Outdoor · 800m · Varsity,800,11,Barrett Lockhart,11,Sacred Heart,2:30.94,FINISHED,milesplit,https://ky.milesplit.com/meets/593513/results
+2024-04-27,track,Outdoor,Mile,Brother Borgia/Coach Cooper Invitational,Outdoor · Mile · Varsity,1609.344,14,Barrett Lockhart,11,Sacred Heart,5:26.63,FINISHED,milesplit,https://ky.milesplit.com/meets/593513/results
+2024-04-20,track,Outdoor,800m,Eastern Relays,Outdoor · 800m · Varsity,800,50,Barrett Lockhart,11,Sacred Heart,2:30.83,FINISHED,milesplit,https://ky.milesplit.com/meets/579410/results
+2024-04-20,track,Outdoor,Mile,Eastern Relays,Outdoor · Mile · Varsity,1609.344,38,Barrett Lockhart,11,Sacred Heart,5:31.75,FINISHED,milesplit,https://ky.milesplit.com/meets/579410/results
+2024-04-16,track,Outdoor,1600m,ST X Master Meet 2,Outdoor · 1600m · Varsity,1600,2,Barrett Lockhart,11,Sacred Heart,5:42.60,FINISHED,milesplit,https://ky.milesplit.com/meets/593511/results
+2024-03-23,track,Outdoor,1600m,OC Kick-Off Classic,Outdoor · 1600m · Varsity,1600,8,Barrett Lockhart,11,Sacred Heart,5:38.75,FINISHED,milesplit,https://ky.milesplit.com/meets/580857/results
+2024-03-23,track,Outdoor,800m,OC Kick-Off Classic,Outdoor · 800m · Varsity,800,6,Barrett Lockhart,11,Sacred Heart,2:32.25,FINISHED,milesplit,https://ky.milesplit.com/meets/580857/results
+2024-03-20,track,Outdoor,1600m,St Xavier All-Comers 1,Outdoor · 1600m · High School,1600,2,Barrett Lockhart,11,Sacred Heart,5:32.77,FINISHED,milesplit,https://ky.milesplit.com/meets/593509/results
+2024-03-20,track,Outdoor,800m,St Xavier All-Comers 1,Outdoor · 800m · High School,800,1,Barrett Lockhart,11,Sacred Heart,2:35.20,FINISHED,milesplit,https://ky.milesplit.com/meets/593509/results
+2024-03-12,track,Outdoor,1600m,SHA Limited Event HS & MS Night,Outdoor · 1600m · Varsity,1600,1,Barrett Lockhart,11,Sacred Heart,5:40.87,FINISHED,milesplit,https://ky.milesplit.com/meets/589049/results
+2024-03-02,track,Indoor,800m,Class 3A KHSAA Indoor Track & Field State Championship,Indoor · 800m · High School,800,18,Barrett Lockhart,11,Sacred Heart,2:31.63,FINISHED,milesplit,https://ky.milesplit.com/meets/594083/results
+2024-02-09,track,Indoor,800m,Eastern Indoors,Indoor · 800m · Varsity,800,67,Barrett Lockhart,11,Sacred Heart,2:36.36,FINISHED,milesplit,https://ky.milesplit.com/meets/579414/results
+2024-02-09,track,Indoor,Mile,Eastern Indoors,Indoor · Mile · Varsity,1609.344,56,Barrett Lockhart,11,Sacred Heart,5:39.56,FINISHED,milesplit,https://ky.milesplit.com/meets/579414/results
+2024-02-03,track,Indoor,800m,Louisville Indoor Games,Indoor · 800m · High School,800,24,Barrett Lockhart,11,Sacred Heart,2:32.93,FINISHED,milesplit,https://ky.milesplit.com/meets/585349/results
+2024-02-03,track,Indoor,Mile,Louisville Indoor Games,Indoor · Mile · High School,1609.344,29,Barrett Lockhart,11,Sacred Heart,5:43.18,FINISHED,milesplit,https://ky.milesplit.com/meets/585349/results
+2023-10-28,xc,,,KHSAA State Cross Country Championships,Varsity,5000,51,Barrett Lockhart,11,Sacred Heart,20:46.91,FINISHED,milesplit,https://ky.milesplit.com/meets/572980/results?type=formatted
+2023-10-21,xc,,,KHSAA Region 4 Class 3A,Varsity,5000,17,Barrett Lockhart,11,Sacred Heart,20:00.49,FINISHED,milesplit,https://ky.milesplit.com/meets/575245/results?type=formatted
+2023-10-03,xc,,,KTCCCA High School Meet of Champions,High School,5000,15,Barrett Lockhart,11,Sacred Heart,21:26.14,FINISHED,milesplit,https://ky.milesplit.com/meets/566955/results?type=formatted
+2023-09-29,xc,,,Louisville XC Classic,Invitational,5000,42,Barrett Lockhart,11,Sacred Heart,21:16.70,FINISHED,milesplit,https://ky.milesplit.com/meets/515295/results?type=formatted
+2023-09-23,xc,,,Midwest Catholic XC Championships,Championship,5000,11,Barrett Lockhart,11,Sacred Heart,20:04.90,FINISHED,milesplit,https://ky.milesplit.com/meets/520427/results?type=formatted
+2023-09-15,xc,,,Trinity / Valkyrie Invitational,Seeded,5000,61,Barrett Lockhart,11,Sacred Heart,19:49.70,FINISHED,milesplit,https://ky.milesplit.com/meets/525162/results?type=formatted
+2023-09-02,xc,,,City Auto MEMPHIS TWILIGHT XC CLASSIC,Varsity,5000,31,Barrett Lockhart,11,Sacred Heart,20:36.29,FINISHED,milesplit,https://ky.milesplit.com/meets/525153/results?type=formatted
+2023-08-26,xc,,,STXXC Tiger Run,Varsity,5000,26,Barrett Lockhart,11,Sacred Heart,20:31.03,FINISHED,milesplit,https://ky.milesplit.com/meets/561943/results?type=formatted
+2023-08-19,xc,,,Central Kentucky Run for the Gold,Varsity,5000,26,Barrett Lockhart,11,Sacred Heart,19:57.02,FINISHED,milesplit,https://ky.milesplit.com/meets/556928/results?type=formatted
+2023-05-09,track,Outdoor,1600m,St. X JV Meet #2,Outdoor · 1600m · High School,1600,5,Barrett Lockhart,10,Sacred Heart,5:53.47,FINISHED,milesplit,https://ky.milesplit.com/meets/513099/results
+2022-10-28,xc,,,KHSAA State Cross Country Championships,3A,5000,28,Barrett Lockhart,10,Sacred Heart,19:42.80,FINISHED,milesplit,https://ky.milesplit.com/meets/496177/results?type=formatted
+2022-10-22,xc,,,KHSAA Region 4 Class 3A,Varsity,5000,11,Barrett Lockhart,10,Sacred Heart,19:40.99,FINISHED,milesplit,https://ky.milesplit.com/meets/502368/results?type=formatted
+2022-10-14,xc,,,KTCCCA Meet of Champions ,Varsity,5000,10,Barrett Lockhart,10,Sacred Heart,20:30.53,FINISHED,milesplit,https://ky.milesplit.com/meets/496752/results?type=formatted
+2022-09-24,xc,,,Hillbilly Run,Varsity,5000,15,Barrett Lockhart,10,Sacred Heart,20:19.06,FINISHED,milesplit,https://ky.milesplit.com/meets/486423/results?type=formatted
+2022-09-16,xc,,,Trinity / Valkyrie Invitational,Elite,5000,49,Barrett Lockhart,10,Sacred Heart,20:25.67,FINISHED,milesplit,https://ky.milesplit.com/meets/462003/results?type=formatted
+2022-09-03,xc,,,Ryle Invitational ,Varsity,5000,9,Barrett Lockhart,10,Sacred Heart,21:00.00,FINISHED,milesplit,https://ky.milesplit.com/meets/478729/results?type=formatted
+2022-08-27,xc,,,Tiger Run,Varsity,5000,15,Barrett Lockhart,10,Sacred Heart,20:01.06,FINISHED,milesplit,https://ky.milesplit.com/meets/484033/results?type=formatted
+2022-08-20,xc,,,Central Kentucky Run for the Gold,Varsity,5000,38,Barrett Lockhart,10,Sacred Heart,20:42.99,FINISHED,milesplit,https://ky.milesplit.com/meets/485983/results?type=formatted
+2021-10-29,xc,,,KHSAA State Cross Country Championships,Varsity,5000,48,Barrett Lockhart,9,Sacred Heart,21:02.20,FINISHED,milesplit,https://ky.milesplit.com/meets/447729/results?type=formatted
+2021-10-23,xc,,,KHSAA Region 4 Class AAA,Varsity,5000,15,Barrett Lockhart,9,Sacred Heart,20:00.10,FINISHED,milesplit,https://ky.milesplit.com/meets/447742/results?type=formatted
+2021-10-16,xc,,,KTCCCA Meet of Champions,3A,5000,9,Barrett Lockhart,9,Sacred Heart,21:00.82,FINISHED,milesplit,https://ky.milesplit.com/meets/436799/results?type=formatted
+2021-10-09,xc,,,Haunted Woods Classic,Varsity,5000,30,Barrett Lockhart,9,Sacred Heart,20:35.89,FINISHED,milesplit,https://ky.milesplit.com/meets/420583/results?type=formatted
+2021-10-02,xc,,,Great American XC Festival,Race of Champions,5000,113,Barrett Lockhart,9,Sacred Heart,20:38.50,FINISHED,milesplit,https://ky.milesplit.com/meets/437655/results?type=formatted
+2021-09-25,xc,,,Midwest Catholic XC Championships,Championship,5000,30,Barrett Lockhart,9,Sacred Heart,20:57.30,FINISHED,milesplit,https://ky.milesplit.com/meets/438287/results?type=formatted
+2021-09-17,xc,,,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,3,Barrett Lockhart,9,Sacred Heart,22:10.15,FINISHED,milesplit,https://ky.milesplit.com/meets/426182/results?type=formatted
+2021-09-10,xc,,,Rumble Through the Jungle,JV,5000,5,Barrett Lockhart,9,Sacred Heart,21:59.03,FINISHED,milesplit,https://ky.milesplit.com/meets/420062/results?type=formatted
+2021-09-10,xc,,,Rumble Through the Jungle,Varsity,5000,34,Barrett Lockhart,9,Sacred Heart,21:10.30,FINISHED,milesplit,https://ky.milesplit.com/meets/420062/results?type=formatted
+2021-08-28,xc,,,Tiger Run,Division B,5000,8,Barrett Lockhart,9,Sacred Heart,22:12.14,FINISHED,milesplit,https://ky.milesplit.com/meets/430947/results?type=formatted

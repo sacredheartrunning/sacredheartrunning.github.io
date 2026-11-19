@@ -1,34 +1,56 @@
-﻿date,sport,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
-2024-11-23,xc,Nike Cross Nationals Southeast Regional,Invitational · Open,5000,335,Beatrice Imber,12,Sacred Heart,22:36.56,FINISHED,milesplit,https://ky.milesplit.com/meets/643403/results?type=formatted
-2024-10-26,xc,KHSAA Region 4 Class 3A,Varsity,5000,39,Beatrice Imber,12,Sacred Heart,21:25.55,FINISHED,milesplit,https://ky.milesplit.com/meets/642496/results?type=formatted
-2024-10-04,xc,Louisville XC Classic,Invitational,5000,69,Beatrice Imber,12,Sacred Heart,22:35.80,FINISHED,milesplit,https://ky.milesplit.com/meets/579413/results?type=formatted
-2024-09-20,xc,Trinity / Valkyrie Invitational,Seeded,5000,153,Beatrice Imber,12,Sacred Heart,22:01.59,FINISHED,milesplit,https://ky.milesplit.com/meets/598802/results?type=formatted
-2024-09-13,xc,The Southern Showcase - Powered by Huntsville High School,Championship,5000,225,Beatrice Imber,12,Sacred Heart,24:02.58,FINISHED,milesplit,https://ky.milesplit.com/meets/582631/results?type=formatted
-2024-08-31,xc,Central Kentucky Run for the Gold,Varsity,5000,107,Beatrice Imber,12,Sacred Heart,22:30.80,FINISHED,milesplit,https://ky.milesplit.com/meets/616960/results?type=formatted
-2024-08-24,xc,St Xavier Tiger Run,Varsity,5000,70,Beatrice Imber,12,Sacred Heart,22:22.04,FINISHED,milesplit,https://ky.milesplit.com/meets/635352/results?type=formatted
-2023-10-28,xc,KHSAA State Cross Country Championships,Varsity,5000,155,Beatrice Imber,11,Sacred Heart,22:30.54,FINISHED,milesplit,https://ky.milesplit.com/meets/572980/results?type=formatted
-2023-10-21,xc,KHSAA Region 4 Class 3A,Varsity,5000,30,Beatrice Imber,11,Sacred Heart,20:56.57,FINISHED,milesplit,https://ky.milesplit.com/meets/575245/results?type=formatted
-2023-10-03,xc,KTCCCA High School Meet of Champions,High School,5000,40,Beatrice Imber,11,Sacred Heart,23:01.58,FINISHED,milesplit,https://ky.milesplit.com/meets/566955/results?type=formatted
-2023-09-29,xc,Louisville XC Classic,Invitational,5000,45,Beatrice Imber,11,Sacred Heart,21:30.00,FINISHED,milesplit,https://ky.milesplit.com/meets/515295/results?type=formatted
-2023-09-23,xc,Midwest Catholic XC Championships,Championship,5000,31,Beatrice Imber,11,Sacred Heart,20:53.50,FINISHED,milesplit,https://ky.milesplit.com/meets/520427/results?type=formatted
-2023-09-15,xc,Trinity / Valkyrie Invitational,Seeded,5000,113,Beatrice Imber,11,Sacred Heart,21:07.40,FINISHED,milesplit,https://ky.milesplit.com/meets/525162/results?type=formatted
-2023-09-02,xc,City Auto MEMPHIS TWILIGHT XC CLASSIC,Varsity,5000,77,Beatrice Imber,11,Sacred Heart,21:51.62,FINISHED,milesplit,https://ky.milesplit.com/meets/525153/results?type=formatted
-2023-08-26,xc,STXXC Tiger Run,Varsity,5000,60,Beatrice Imber,11,Sacred Heart,22:17.46,FINISHED,milesplit,https://ky.milesplit.com/meets/561943/results?type=formatted
-2023-08-19,xc,Central Kentucky Run for the Gold,Varsity,5000,97,Beatrice Imber,11,Sacred Heart,21:46.59,FINISHED,milesplit,https://ky.milesplit.com/meets/556928/results?type=formatted
-2022-10-28,xc,KHSAA State Cross Country Championships,3A,5000,69,Beatrice Imber,10,Sacred Heart,20:45.20,FINISHED,milesplit,https://ky.milesplit.com/meets/496177/results?type=formatted
-2022-10-22,xc,KHSAA Region 4 Class 3A,Varsity,5000,19,Beatrice Imber,10,Sacred Heart,20:47.23,FINISHED,milesplit,https://ky.milesplit.com/meets/502368/results?type=formatted
-2022-10-14,xc,KTCCCA Meet of Champions ,Varsity,5000,29,Beatrice Imber,10,Sacred Heart,21:23.76,FINISHED,milesplit,https://ky.milesplit.com/meets/496752/results?type=formatted
-2022-09-30,xc,Louisville XC Classic,Varsity,5000,67,Beatrice Imber,10,Sacred Heart,20:49.40,FINISHED,milesplit,https://ky.milesplit.com/meets/458220/results?type=formatted
-2022-09-24,xc,Hillbilly Run,Varsity,5000,29,Beatrice Imber,10,Sacred Heart,20:52.22,FINISHED,milesplit,https://ky.milesplit.com/meets/486423/results?type=formatted
-2022-09-16,xc,Trinity / Valkyrie Invitational,Elite,5000,93,Beatrice Imber,10,Sacred Heart,21:33.10,FINISHED,milesplit,https://ky.milesplit.com/meets/462003/results?type=formatted
-2022-09-03,xc,Ryle Invitational ,Varsity,5000,31,Beatrice Imber,10,Sacred Heart,22:53.20,FINISHED,milesplit,https://ky.milesplit.com/meets/478729/results?type=formatted
-2022-08-27,xc,Tiger Run,Varsity,5000,40,Beatrice Imber,10,Sacred Heart,21:18.14,FINISHED,milesplit,https://ky.milesplit.com/meets/484033/results?type=formatted
-2022-08-20,xc,Central Kentucky Run for the Gold,Varsity,5000,89,Beatrice Imber,10,Sacred Heart,22:29.31,FINISHED,milesplit,https://ky.milesplit.com/meets/485983/results?type=formatted
-2021-10-23,xc,KHSAA Region 4 Class AAA,Varsity,5000,36,Beatrice Imber,9,Sacred Heart,21:09.19,FINISHED,milesplit,https://ky.milesplit.com/meets/447742/results?type=formatted
-2021-10-16,xc,KTCCCA Meet of Champions,3A,5000,20,Beatrice Imber,9,Sacred Heart,21:47.61,FINISHED,milesplit,https://ky.milesplit.com/meets/436799/results?type=formatted
-2021-10-09,xc,Haunted Woods Classic,Varsity,5000,60,Beatrice Imber,9,Sacred Heart,21:37.68,FINISHED,milesplit,https://ky.milesplit.com/meets/420583/results?type=formatted
-2021-10-02,xc,Great American XC Festival,Blue,5000,36,Beatrice Imber,9,Sacred Heart,21:30.10,FINISHED,milesplit,https://ky.milesplit.com/meets/437655/results?type=formatted
-2021-09-25,xc,Midwest Catholic XC Championships,Championship,5000,38,Beatrice Imber,9,Sacred Heart,21:14.70,FINISHED,milesplit,https://ky.milesplit.com/meets/438287/results?type=formatted
-2021-09-17,xc,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,7,Beatrice Imber,9,Sacred Heart,22:22.97,FINISHED,milesplit,https://ky.milesplit.com/meets/426182/results?type=formatted
-2021-09-10,xc,Rumble Through the Jungle,JV,5000,8,Beatrice Imber,9,Sacred Heart,22:41.46,FINISHED,milesplit,https://ky.milesplit.com/meets/420062/results?type=formatted
-2021-08-28,xc,Tiger Run,Division B,5000,11,Beatrice Imber,9,Sacred Heart,22:19.80,FINISHED,milesplit,https://ky.milesplit.com/meets/430947/results?type=formatted
+﻿date,sport,season_type,event_name,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
+2025-03-27,track,Outdoor,1600m,Ballard Quad TF Meet 2,Outdoor · 1600m · JV,1600,9,Beatrice Imber,12,Sacred Heart,6:12.78,FINISHED,milesplit,https://ky.milesplit.com/meets/656464/results
+2025-03-18,track,Outdoor,800m,St Xavier JV Mini Meet 1,Outdoor · 800m · JV,800,12,Beatrice Imber,12,Sacred Heart,2:53.88,FINISHED,milesplit,https://ky.milesplit.com/meets/658423/results
+2024-11-23,xc,,,Nike Cross Nationals Southeast Regional,Invitational · Open,5000,335,Beatrice Imber,12,Sacred Heart,22:36.56,FINISHED,milesplit,https://ky.milesplit.com/meets/643403/results?type=formatted
+2024-11-16,track,Outdoor,3200m,Lloyd White Memorial Distance Festival,Outdoor · 3200m · Varsity,3200,96,Beatrice Imber,12,Sacred Heart,13:05.16,FINISHED,milesplit,https://ky.milesplit.com/meets/647345/results
+2024-10-26,xc,,,KHSAA Region 4 Class 3A,Varsity,5000,39,Beatrice Imber,12,Sacred Heart,21:25.55,FINISHED,milesplit,https://ky.milesplit.com/meets/642496/results?type=formatted
+2024-10-04,xc,,,Louisville XC Classic,Invitational,5000,69,Beatrice Imber,12,Sacred Heart,22:35.80,FINISHED,milesplit,https://ky.milesplit.com/meets/579413/results?type=formatted
+2024-09-20,xc,,,Trinity / Valkyrie Invitational,Seeded,5000,153,Beatrice Imber,12,Sacred Heart,22:01.59,FINISHED,milesplit,https://ky.milesplit.com/meets/598802/results?type=formatted
+2024-09-13,xc,,,The Southern Showcase - Powered by Huntsville High School,Championship,5000,225,Beatrice Imber,12,Sacred Heart,24:02.58,FINISHED,milesplit,https://ky.milesplit.com/meets/582631/results?type=formatted
+2024-08-31,xc,,,Central Kentucky Run for the Gold,Varsity,5000,107,Beatrice Imber,12,Sacred Heart,22:30.80,FINISHED,milesplit,https://ky.milesplit.com/meets/616960/results?type=formatted
+2024-08-24,xc,,,St Xavier Tiger Run,Varsity,5000,70,Beatrice Imber,12,Sacred Heart,22:22.04,FINISHED,milesplit,https://ky.milesplit.com/meets/635352/results?type=formatted
+2024-05-20,track,Outdoor,3200m,Class 3A Region 4,Outdoor · 3200m · Varsity,3200,14,Beatrice Imber,11,Sacred Heart,13:27.99,FINISHED,milesplit,https://ky.milesplit.com/meets/615734/results
+2024-04-16,track,Outdoor,3200m,ST X Master Meet 2,Outdoor · 3200m · Varsity,3200,1,Beatrice Imber,11,Sacred Heart,13:11.80,FINISHED,milesplit,https://ky.milesplit.com/meets/593511/results
+2024-04-13,track,Outdoor,3200m,Johnny Conn Invitational,Outdoor · 3200m · Varsity,3200,6,Beatrice Imber,11,Sacred Heart,13:15.66,FINISHED,milesplit,https://ky.milesplit.com/meets/583055/results
+2024-03-23,track,Outdoor,3200m,OC Kick-Off Classic,Outdoor · 3200m · Varsity,3200,5,Beatrice Imber,11,Sacred Heart,13:04.49,FINISHED,milesplit,https://ky.milesplit.com/meets/580857/results
+2024-03-16,track,Outdoor,3200m,Harry Greschel Invitational,Outdoor · 3200m · Varsity,3200,3,Beatrice Imber,11,Sacred Heart,13:35.24,FINISHED,milesplit,https://ky.milesplit.com/meets/569742/results
+2024-03-12,track,Outdoor,1600m,SHA Limited Event HS & MS Night,Outdoor · 1600m · Varsity,1600,3,Beatrice Imber,11,Sacred Heart,6:03.95,FINISHED,milesplit,https://ky.milesplit.com/meets/589049/results
+2024-02-09,track,Indoor,2Mile,Eastern Indoors,Indoor · 2Mile · Varsity,3218.688,31,Beatrice Imber,11,Sacred Heart,13:26.15,FINISHED,milesplit,https://ky.milesplit.com/meets/579414/results
+2023-10-28,xc,,,KHSAA State Cross Country Championships,Varsity,5000,155,Beatrice Imber,11,Sacred Heart,22:30.54,FINISHED,milesplit,https://ky.milesplit.com/meets/572980/results?type=formatted
+2023-10-21,xc,,,KHSAA Region 4 Class 3A,Varsity,5000,30,Beatrice Imber,11,Sacred Heart,20:56.57,FINISHED,milesplit,https://ky.milesplit.com/meets/575245/results?type=formatted
+2023-10-03,xc,,,KTCCCA High School Meet of Champions,High School,5000,40,Beatrice Imber,11,Sacred Heart,23:01.58,FINISHED,milesplit,https://ky.milesplit.com/meets/566955/results?type=formatted
+2023-09-29,xc,,,Louisville XC Classic,Invitational,5000,45,Beatrice Imber,11,Sacred Heart,21:30.00,FINISHED,milesplit,https://ky.milesplit.com/meets/515295/results?type=formatted
+2023-09-23,xc,,,Midwest Catholic XC Championships,Championship,5000,31,Beatrice Imber,11,Sacred Heart,20:53.50,FINISHED,milesplit,https://ky.milesplit.com/meets/520427/results?type=formatted
+2023-09-15,xc,,,Trinity / Valkyrie Invitational,Seeded,5000,113,Beatrice Imber,11,Sacred Heart,21:07.40,FINISHED,milesplit,https://ky.milesplit.com/meets/525162/results?type=formatted
+2023-09-02,xc,,,City Auto MEMPHIS TWILIGHT XC CLASSIC,Varsity,5000,77,Beatrice Imber,11,Sacred Heart,21:51.62,FINISHED,milesplit,https://ky.milesplit.com/meets/525153/results?type=formatted
+2023-08-26,xc,,,STXXC Tiger Run,Varsity,5000,60,Beatrice Imber,11,Sacred Heart,22:17.46,FINISHED,milesplit,https://ky.milesplit.com/meets/561943/results?type=formatted
+2023-08-19,xc,,,Central Kentucky Run for the Gold,Varsity,5000,97,Beatrice Imber,11,Sacred Heart,21:46.59,FINISHED,milesplit,https://ky.milesplit.com/meets/556928/results?type=formatted
+2023-05-22,track,Outdoor,3200m,Class 3A Region 4,Outdoor · 3200m · Varsity,3200,11,Beatrice Imber,10,Sacred Heart,13:00.22,FINISHED,milesplit,https://ky.milesplit.com/meets/547731/results
+2023-05-13,track,Outdoor,1600m,Louisville Area JV Championship,Outdoor · 1600m · High School,1600,4,Beatrice Imber,10,Sacred Heart,5:59.98,FINISHED,milesplit,https://ky.milesplit.com/meets/513122/results
+2023-05-09,track,Outdoor,1600m,St. X JV Meet #2,Outdoor · 1600m · High School,1600,9,Beatrice Imber,10,Sacred Heart,6:04.67,FINISHED,milesplit,https://ky.milesplit.com/meets/513099/results
+2023-04-28,track,Outdoor,Mile,Brother Borgia/Coach Cooper Invitational,Outdoor · Mile · High School,1609.344,33,Beatrice Imber,10,Sacred Heart,6:00.83,FINISHED,milesplit,https://ky.milesplit.com/meets/510206/results
+2023-04-21,track,Outdoor,Mile,Eastern Relays,Outdoor · Mile · Open,1609.344,8,Beatrice Imber,10,Sacred Heart,5:52.52,FINISHED,milesplit,https://ky.milesplit.com/meets/507446/results
+2023-04-15,track,Outdoor,1600m,Johnny Conn Invitational,Outdoor · 1600m · Varsity,1600,16,Beatrice Imber,10,Sacred Heart,5:58.18,FINISHED,milesplit,https://ky.milesplit.com/meets/513051/results
+2023-04-11,track,Outdoor,1600m,Saint Xavier Master Meet #2 (JV Meet) Full,Outdoor · 1600m · High School,1600,12,Beatrice Imber,10,Sacred Heart,6:08.77,FINISHED,milesplit,https://ky.milesplit.com/meets/513098/results
+2023-04-11,track,Outdoor,800m,Saint Xavier Master Meet #2 (JV Meet) Full,Outdoor · 800m · High School,800,15,Beatrice Imber,10,Sacred Heart,2:47.97,FINISHED,milesplit,https://ky.milesplit.com/meets/513098/results
+2023-03-25,track,Outdoor,1600m,OC Kick-Off Classic,Outdoor · 1600m · Varsity,1600,11,Beatrice Imber,10,Sacred Heart,5:57.66,FINISHED,milesplit,https://ky.milesplit.com/meets/506606/results
+2023-03-21,track,Outdoor,1600m,Saint Xavier Master Meet #1,Outdoor · 1600m · High School,1600,2,Beatrice Imber,10,Sacred Heart,5:57.17,FINISHED,milesplit,https://ky.milesplit.com/meets/513094/results
+2023-03-21,track,Outdoor,800m,Saint Xavier Master Meet #1,Outdoor · 800m · High School,800,5,Beatrice Imber,10,Sacred Heart,2:49.24,FINISHED,milesplit,https://ky.milesplit.com/meets/513094/results
+2023-03-06,track,Outdoor,1600m,SHA Master Meet 1,Outdoor · 1600m · Varsity,1600,3,Beatrice Imber,10,Sacred Heart,5:54.53,FINISHED,milesplit,https://ky.milesplit.com/meets/517286/results
+2022-10-28,xc,,,KHSAA State Cross Country Championships,3A,5000,69,Beatrice Imber,10,Sacred Heart,20:45.20,FINISHED,milesplit,https://ky.milesplit.com/meets/496177/results?type=formatted
+2022-10-22,xc,,,KHSAA Region 4 Class 3A,Varsity,5000,19,Beatrice Imber,10,Sacred Heart,20:47.23,FINISHED,milesplit,https://ky.milesplit.com/meets/502368/results?type=formatted
+2022-10-14,xc,,,KTCCCA Meet of Champions ,Varsity,5000,29,Beatrice Imber,10,Sacred Heart,21:23.76,FINISHED,milesplit,https://ky.milesplit.com/meets/496752/results?type=formatted
+2022-09-30,xc,,,Louisville XC Classic,Varsity,5000,67,Beatrice Imber,10,Sacred Heart,20:49.40,FINISHED,milesplit,https://ky.milesplit.com/meets/458220/results?type=formatted
+2022-09-24,xc,,,Hillbilly Run,Varsity,5000,29,Beatrice Imber,10,Sacred Heart,20:52.22,FINISHED,milesplit,https://ky.milesplit.com/meets/486423/results?type=formatted
+2022-09-16,xc,,,Trinity / Valkyrie Invitational,Elite,5000,93,Beatrice Imber,10,Sacred Heart,21:33.10,FINISHED,milesplit,https://ky.milesplit.com/meets/462003/results?type=formatted
+2022-09-03,xc,,,Ryle Invitational ,Varsity,5000,31,Beatrice Imber,10,Sacred Heart,22:53.20,FINISHED,milesplit,https://ky.milesplit.com/meets/478729/results?type=formatted
+2022-08-27,xc,,,Tiger Run,Varsity,5000,40,Beatrice Imber,10,Sacred Heart,21:18.14,FINISHED,milesplit,https://ky.milesplit.com/meets/484033/results?type=formatted
+2022-08-20,xc,,,Central Kentucky Run for the Gold,Varsity,5000,89,Beatrice Imber,10,Sacred Heart,22:29.31,FINISHED,milesplit,https://ky.milesplit.com/meets/485983/results?type=formatted
+2021-10-23,xc,,,KHSAA Region 4 Class AAA,Varsity,5000,36,Beatrice Imber,9,Sacred Heart,21:09.19,FINISHED,milesplit,https://ky.milesplit.com/meets/447742/results?type=formatted
+2021-10-16,xc,,,KTCCCA Meet of Champions,3A,5000,20,Beatrice Imber,9,Sacred Heart,21:47.61,FINISHED,milesplit,https://ky.milesplit.com/meets/436799/results?type=formatted
+2021-10-09,xc,,,Haunted Woods Classic,Varsity,5000,60,Beatrice Imber,9,Sacred Heart,21:37.68,FINISHED,milesplit,https://ky.milesplit.com/meets/420583/results?type=formatted
+2021-10-02,xc,,,Great American XC Festival,Blue,5000,36,Beatrice Imber,9,Sacred Heart,21:30.10,FINISHED,milesplit,https://ky.milesplit.com/meets/437655/results?type=formatted
+2021-09-25,xc,,,Midwest Catholic XC Championships,Championship,5000,38,Beatrice Imber,9,Sacred Heart,21:14.70,FINISHED,milesplit,https://ky.milesplit.com/meets/438287/results?type=formatted
+2021-09-17,xc,,,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,7,Beatrice Imber,9,Sacred Heart,22:22.97,FINISHED,milesplit,https://ky.milesplit.com/meets/426182/results?type=formatted
+2021-09-10,xc,,,Rumble Through the Jungle,JV,5000,8,Beatrice Imber,9,Sacred Heart,22:41.46,FINISHED,milesplit,https://ky.milesplit.com/meets/420062/results?type=formatted
+2021-08-28,xc,,,Tiger Run,Division B,5000,11,Beatrice Imber,9,Sacred Heart,22:19.80,FINISHED,milesplit,https://ky.milesplit.com/meets/430947/results?type=formatted

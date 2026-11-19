@@ -1,4 +1,17 @@
-﻿date,sport,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
-2026-09-05,xc,Ryle Invite,JV,5000,18,Ashleah Smith,12,Sacred Heart,24:35.71,FINISHED,milesplit,https://ky.milesplit.com/meets/755559/results?type=formatted
-2026-08-25,xc,AHS-SHA Palindrome JV Classic,JV,3000,2,Ashleah Smith,,Sacred Heart,13:27.90,FINISHED,milesplit,https://ky.milesplit.com/meets/775574-ahs-sha-palindrome-jv-classic-girls-only-2026/results/1313597/raw
-2026-08-08,xc,"ST X, SHA, Manual Alumni XC Meet",High School,3218.688,32,Ashleah Smith,12,Sacred Heart,14:18.56,FINISHED,milesplit,https://ky.milesplit.com/meets/772654/results?type=formatted
+﻿date,sport,season_type,event_name,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
+2026-09-05,xc,,,Ryle Invite,JV,5000,18,Ashleah Smith,12,Sacred Heart,24:35.71,FINISHED,milesplit,https://ky.milesplit.com/meets/755559/results?type=formatted
+2026-08-25,xc,,,AHS-SHA Palindrome JV Classic,JV,3000,2,Ashleah Smith,,Sacred Heart,13:27.90,FINISHED,milesplit,https://ky.milesplit.com/meets/775574-ahs-sha-palindrome-jv-classic-girls-only-2026/results/1313597/raw
+2026-08-08,xc,,,"ST X, SHA, Manual Alumni XC Meet",High School,3218.688,32,Ashleah Smith,12,Sacred Heart,14:18.56,FINISHED,milesplit,https://ky.milesplit.com/meets/772654/results?type=formatted
+2026-05-05,track,Outdoor,800m,Metro JV Championships,Outdoor · 800m · JV,800,2,Ashleah Smith,11,Sacred Heart,2:39.45,FINISHED,milesplit,https://ky.milesplit.com/meets/741237/results
+2026-04-30,track,Outdoor,800m,Oldham County Sundown,Outdoor · 800m · Varsity,800,11,Ashleah Smith,11,Sacred Heart,2:36.48,FINISHED,milesplit,https://ky.milesplit.com/meets/697509/results
+2026-04-28,track,Outdoor,800m,St. Xavier JV Meet 2,Outdoor · 800m · JV,800,6,Ashleah Smith,11,Sacred Heart,2:36.21,FINISHED,milesplit,https://ky.milesplit.com/meets/741235/results
+2026-04-13,track,Outdoor,800m,Sacred Heart HS All-Comers,Outdoor · 800m · High School,800,4,Ashleah Smith,11,Sacred Heart,2:41.87,FINISHED,milesplit,https://ky.milesplit.com/meets/741215/results
+2025-05-20,track,Outdoor,800m,Class 3A Region 4,Outdoor · 800m · Varsity,800,6,Ashleah Smith,10,Sacred Heart,2:26.70,FINISHED,milesplit,https://ky.milesplit.com/meets/681768/results
+2025-05-10,track,Outdoor,800m,Metro Meet of Champions,Outdoor · 800m · Varsity,800,6,Ashleah Smith,10,Sacred Heart,2:25.62,FINISHED,milesplit,https://ky.milesplit.com/meets/692790/results
+2025-04-30,track,Outdoor,800m,St X JV Series Meet 3,Outdoor · 800m · JV,800,2,Ashleah Smith,10,Sacred Heart,2:31.83,FINISHED,milesplit,https://ky.milesplit.com/meets/686307/results
+2025-04-19,track,Outdoor,800m,Eastern Relays,Outdoor · 800m · Invitational,800,26,Ashleah Smith,10,Sacred Heart,2:26.06,FINISHED,milesplit,https://ky.milesplit.com/meets/638835/results
+2025-04-16,track,Outdoor,800m,St. X JV Series Meet 2,Outdoor · 800m · JV,800,1,Ashleah Smith,10,Sacred Heart,2:35.32,FINISHED,milesplit,https://ky.milesplit.com/meets/689436/results
+2025-03-27,track,Outdoor,800m,Ballard Quad TF Meet 2,Outdoor · 800m · JV,800,3,Ashleah Smith,10,Sacred Heart,2:41.23,FINISHED,milesplit,https://ky.milesplit.com/meets/656464/results
+2024-06-01,track,Outdoor,800m,KHSAA Class 3A Track & Field State Championship,Outdoor · 800m · 3A,800,15,Ashleah Smith,9,Sacred Heart,2:24.81,FINISHED,milesplit,https://ky.milesplit.com/meets/620175/results
+2024-05-20,track,Outdoor,800m,Class 3A Region 4,Outdoor · 800m · Varsity,800,5,Ashleah Smith,9,Sacred Heart,2:25.29,FINISHED,milesplit,https://ky.milesplit.com/meets/615734/results
+2024-05-15,track,Outdoor,800m,Louisville Meet of Champions,Outdoor · 800m · Open,800,1,Ashleah Smith,9,Sacred Heart,2:28.53,FINISHED,milesplit,https://ky.milesplit.com/meets/583135/results

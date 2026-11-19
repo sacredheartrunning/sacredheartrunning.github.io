@@ -1,29 +1,47 @@
-﻿date,sport,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
-2026-10-31,xc,2026 KHSAA State Cross Country Championships,Class 3A Varsity,5000,41,Libby Gipe,,Sacred Heart,19:50.21,FINISHED,milesplit,https://milesplit.live/meets/774035/events/1/results/F/F
-2026-10-10,xc,Haunted Woods Classic,Varsity,5000,10,Libby Gipe,12,Sacred Heart,19:52.10,FINISHED,milesplit,https://ky.milesplit.com/meets/766119/results?type=formatted
-2026-10-03,xc,Nike XC Town Twilight Invitational,Championship,5000,139,Libby Gipe,12,Sacred Heart,19:39.00,FINISHED,milesplit,https://ky.milesplit.com/meets/787649/results?type=formatted
-2026-09-26,xc,Palatine Invite - Meet of Champions,Varsity,4828.032,78,Libby Gipe,12,Sacred Heart,19:21.00,FINISHED,milesplit,https://ky.milesplit.com/meets/776744/results?type=formatted
-2026-08-22,xc,STXXC Tiger Run 2026,Varsity,5000,14,Libby Gipe,12,Sacred Heart,19:22.60,FINISHED,milesplit,https://ky.milesplit.com/meets/771610-stxxc-tiger-run-2026/results/1313201/raw
-2026-08-08,xc,"ST X, SHA, Manual Alumni XC Meet",High School,3218.688,3,Libby Gipe,12,Sacred Heart,12:01.11,FINISHED,milesplit,https://ky.milesplit.com/meets/772654/results?type=formatted
-2025-11-01,xc,2025 KHSAA State Cross Country Championships,3A,5000,30,Libby Gipe,11,Sacred Heart,19:59.79,FINISHED,milesplit,https://ky.milesplit.com/meets/711786/results?type=formatted
-2025-10-23,xc,Metro JV Regional XC,JV,5000,1,Libby Gipe,11,Sacred Heart,19:24.53,FINISHED,milesplit,https://ky.milesplit.com/meets/715412/results?type=formatted
-2025-10-03,xc,Nike XC Town Twilight Invitational,Championship,5000,144,Libby Gipe,11,Sacred Heart,19:51.68,FINISHED,milesplit,https://ky.milesplit.com/meets/709341/results?type=formatted
-2025-09-27,xc,Hillbilly Run,Varsity,5000,15,Libby Gipe,11,Sacred Heart,20:25.52,FINISHED,milesplit,https://ky.milesplit.com/meets/694963/results?type=formatted
-2025-09-19,xc,Trinity / Valkyrie Invitational,Rick Heim,5000,82,Libby Gipe,11,Sacred Heart,20:43.00,FINISHED,milesplit,https://ky.milesplit.com/meets/660251/results?type=formatted
-2024-12-07,xc,New Balance RunningLane XC Championships,Silver,5000,26,Libby Gipe,10,Sacred Heart,20:09.95,FINISHED,milesplit,https://ky.milesplit.com/meets/626800/results?type=formatted
-2024-11-02,xc,KHSAA State Cross Country Championships,3A,5000,101,Libby Gipe,10,Sacred Heart,21:23.15,FINISHED,milesplit,https://ky.milesplit.com/meets/627923/results?type=formatted
-2024-10-26,xc,KHSAA Region 4 Class 3A,Varsity,5000,26,Libby Gipe,10,Sacred Heart,20:25.96,FINISHED,milesplit,https://ky.milesplit.com/meets/642496/results?type=formatted
-2024-10-04,xc,Louisville XC Classic,Invitational,5000,34,Libby Gipe,10,Sacred Heart,21:20.20,FINISHED,milesplit,https://ky.milesplit.com/meets/579413/results?type=formatted
-2024-09-20,xc,Trinity / Valkyrie Invitational,Seeded,5000,78,Libby Gipe,10,Sacred Heart,20:22.17,FINISHED,milesplit,https://ky.milesplit.com/meets/598802/results?type=formatted
-2024-09-13,xc,The Southern Showcase - Powered by Huntsville High School,Championship,5000,126,Libby Gipe,10,Sacred Heart,21:07.95,FINISHED,milesplit,https://ky.milesplit.com/meets/582631/results?type=formatted
-2024-08-31,xc,Central Kentucky Run for the Gold,Varsity,5000,76,Libby Gipe,10,Sacred Heart,21:22.50,FINISHED,milesplit,https://ky.milesplit.com/meets/616960/results?type=formatted
-2024-08-24,xc,St Xavier Tiger Run,Varsity,5000,23,Libby Gipe,10,Sacred Heart,20:30.40,FINISHED,milesplit,https://ky.milesplit.com/meets/635352/results?type=formatted
-2023-10-19,xc,Metro JV Regional,JV,5000,13,Libby Gipe,9,Sacred Heart,21:09.08,FINISHED,milesplit,https://ky.milesplit.com/meets/509553/results?type=formatted
-2023-10-03,xc,KTCCCA High School Meet of Champions,High School,5000,60,Libby Gipe,9,Sacred Heart,24:05.77,FINISHED,milesplit,https://ky.milesplit.com/meets/566955/results?type=formatted
-2023-09-29,xc,Louisville XC Classic,Open · Open,5000,12,Libby Gipe,9,Sacred Heart,22:54.30,FINISHED,milesplit,https://ky.milesplit.com/meets/515295/results?type=formatted
-2023-09-23,xc,Midwest Catholic XC Championships,Open · Open,5000,6,Libby Gipe,9,Sacred Heart,22:40.70,FINISHED,milesplit,https://ky.milesplit.com/meets/520427/results?type=formatted
-2023-09-15,xc,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,10,Libby Gipe,9,Sacred Heart,22:08.70,FINISHED,milesplit,https://ky.milesplit.com/meets/525162/results?type=formatted
-2023-09-05,xc,SHA XC Newcomer @ Seneca Series Meet 2 - HS & MS ,Varsity,4000,1,Libby Gipe,9,Sacred Heart,18:06.34,FINISHED,milesplit,https://ky.milesplit.com/meets/562563/results?type=formatted
-2023-09-02,xc,City Auto MEMPHIS TWILIGHT XC CLASSIC,JV,5000,22,Libby Gipe,9,Sacred Heart,23:35.43,FINISHED,milesplit,https://ky.milesplit.com/meets/525153/results?type=formatted
-2023-08-29,xc,SHA XC Newcomer @ Seneca Series Meet 1 - HS & MS,Varsity,4000,2,Libby Gipe,9,Sacred Heart,18:14.09,FINISHED,milesplit,https://ky.milesplit.com/meets/562562/results?type=formatted
-2023-08-26,xc,STXXC Tiger Run,Division B,5000,27,Libby Gipe,9,Sacred Heart,23:33.62,FINISHED,milesplit,https://ky.milesplit.com/meets/561943/results?type=formatted
+﻿date,sport,season_type,event_name,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
+2026-10-31,xc,,,2026 KHSAA State Cross Country Championships,Class 3A Varsity,5000,41,Libby Gipe,,Sacred Heart,19:50.21,FINISHED,milesplit,https://milesplit.live/meets/774035/events/1/results/F/F
+2026-10-10,xc,,,Haunted Woods Classic,Varsity,5000,10,Libby Gipe,12,Sacred Heart,19:52.10,FINISHED,milesplit,https://ky.milesplit.com/meets/766119/results?type=formatted
+2026-10-03,xc,,,Nike XC Town Twilight Invitational,Championship,5000,139,Libby Gipe,12,Sacred Heart,19:39.00,FINISHED,milesplit,https://ky.milesplit.com/meets/787649/results?type=formatted
+2026-09-26,xc,,,Palatine Invite - Meet of Champions,Varsity,4828.032,78,Libby Gipe,12,Sacred Heart,19:21.00,FINISHED,milesplit,https://ky.milesplit.com/meets/776744/results?type=formatted
+2026-08-22,xc,,,STXXC Tiger Run 2026,Varsity,5000,14,Libby Gipe,12,Sacred Heart,19:22.60,FINISHED,milesplit,https://ky.milesplit.com/meets/771610-stxxc-tiger-run-2026/results/1313201/raw
+2026-08-08,xc,,,"ST X, SHA, Manual Alumni XC Meet",High School,3218.688,3,Libby Gipe,12,Sacred Heart,12:01.11,FINISHED,milesplit,https://ky.milesplit.com/meets/772654/results?type=formatted
+2026-03-04,track,Indoor,3200m,Class 3A KHSAA Indoor Track & Field State Championships,Indoor · 3200m · High School,3200,6,Libby Gipe,11,Sacred Heart,11:48.34,FINISHED,milesplit,https://ky.milesplit.com/meets/729287/results
+2026-02-07,track,Indoor,2Mile,Eastern Indoors,Indoor · 2Mile · Invitational,3218.688,16,Libby Gipe,11,Sacred Heart,11:49.07,FINISHED,milesplit,https://ky.milesplit.com/meets/719763/results
+2025-11-15,track,Outdoor,3200m,Lloyd White Memorial Distance Festival,Outdoor · 3200m · Varsity,3200,32,Libby Gipe,11,Sacred Heart,11:45.12,FINISHED,milesplit,https://ky.milesplit.com/meets/709206/results
+2025-11-01,xc,,,2025 KHSAA State Cross Country Championships,3A,5000,30,Libby Gipe,11,Sacred Heart,19:59.79,FINISHED,milesplit,https://ky.milesplit.com/meets/711786/results?type=formatted
+2025-10-23,xc,,,Metro JV Regional XC,JV,5000,1,Libby Gipe,11,Sacred Heart,19:24.53,FINISHED,milesplit,https://ky.milesplit.com/meets/715412/results?type=formatted
+2025-10-03,xc,,,Nike XC Town Twilight Invitational,Championship,5000,144,Libby Gipe,11,Sacred Heart,19:51.68,FINISHED,milesplit,https://ky.milesplit.com/meets/709341/results?type=formatted
+2025-09-27,xc,,,Hillbilly Run,Varsity,5000,15,Libby Gipe,11,Sacred Heart,20:25.52,FINISHED,milesplit,https://ky.milesplit.com/meets/694963/results?type=formatted
+2025-09-19,xc,,,Trinity / Valkyrie Invitational,Rick Heim,5000,82,Libby Gipe,11,Sacred Heart,20:43.00,FINISHED,milesplit,https://ky.milesplit.com/meets/660251/results?type=formatted
+2025-05-31,track,Outdoor,3200m,KHSAA Track & Field State Championship,Outdoor · 3200m · 3A,3200,11,Libby Gipe,10,Sacred Heart,11:48.39,FINISHED,milesplit,https://ky.milesplit.com/meets/660140/results
+2025-05-20,track,Outdoor,3200m,Class 3A Region 4,Outdoor · 3200m · Varsity,3200,5,Libby Gipe,10,Sacred Heart,11:43.34,FINISHED,milesplit,https://ky.milesplit.com/meets/681768/results
+2025-05-10,track,Outdoor,3200m,Metro Meet of Champions,Outdoor · 3200m · Varsity,3200,3,Libby Gipe,10,Sacred Heart,11:41.60,FINISHED,milesplit,https://ky.milesplit.com/meets/692790/results
+2025-05-03,track,Outdoor,3200m,Run for the Roses 3200,Outdoor · 3200m · Varsity,3200,4,Libby Gipe,10,Sacred Heart,11:41.60,FINISHED,milesplit,https://ky.milesplit.com/meets/641769/results
+2025-04-26,track,Outdoor,3200m,Brother Borgia Coach Cooper Invitational,Outdoor · 3200m · Varsity,3200,1,Libby Gipe,10,Sacred Heart,11:54.61,FINISHED,milesplit,https://ky.milesplit.com/meets/663643/results
+2025-04-19,track,Outdoor,Mile,Eastern Relays,Outdoor · Mile · Invitational,1609.344,47,Libby Gipe,10,Sacred Heart,5:36.54,FINISHED,milesplit,https://ky.milesplit.com/meets/638835/results
+2025-04-12,track,Outdoor,3200m,Johnny Conn Invitational,Outdoor · 3200m · Varsity,3200,1,Libby Gipe,10,Sacred Heart,11:53.80,FINISHED,milesplit,https://ky.milesplit.com/meets/634109/results
+2025-03-27,track,Outdoor,1600m,Ballard Quad TF Meet 2,Outdoor · 1600m · JV,1600,1,Libby Gipe,10,Sacred Heart,5:37.87,FINISHED,milesplit,https://ky.milesplit.com/meets/656464/results
+2025-03-27,track,Outdoor,800m,Ballard Quad TF Meet 2,Outdoor · 800m · JV,800,2,Libby Gipe,10,Sacred Heart,2:39.03,FINISHED,milesplit,https://ky.milesplit.com/meets/656464/results
+2025-03-22,track,Outdoor,5000m,KYtrackXC.com 5K Showdown,Outdoor · 5000m · Varsity,5000,5,Libby Gipe,10,Sacred Heart,19:37.80,FINISHED,milesplit,https://ky.milesplit.com/meets/660826/results
+2025-03-18,track,Outdoor,1600m,St Xavier JV Mini Meet 1,Outdoor · 1600m · JV,1600,1,Libby Gipe,10,Sacred Heart,5:46.00,FINISHED,milesplit,https://ky.milesplit.com/meets/658423/results
+2025-03-06,track,Indoor,3200m,KHSAA Indoor Track & Field State Championships ,Indoor · 3200m · 3A,3200,10,Libby Gipe,10,Sacred Heart,11:57.69,FINISHED,milesplit,https://ky.milesplit.com/meets/652433/results
+2025-02-23,track,Indoor,3200m,High School Classic,Indoor · 3200m · High School,3200,7,Libby Gipe,10,Sacred Heart,12:01.39,FINISHED,milesplit,https://ky.milesplit.com/meets/640220/results
+2025-02-12,track,Indoor,3200m,JCPS HS Dev League Week 4,Indoor · 3200m · High School,3200,1,Libby Gipe,10,Sacred Heart,12:12.03,FINISHED,milesplit,https://ky.milesplit.com/meets/652645/results
+2024-12-07,xc,,,New Balance RunningLane XC Championships,Silver,5000,26,Libby Gipe,10,Sacred Heart,20:09.95,FINISHED,milesplit,https://ky.milesplit.com/meets/626800/results?type=formatted
+2024-11-16,track,Outdoor,3200m,Lloyd White Memorial Distance Festival,Outdoor · 3200m · Varsity,3200,58,Libby Gipe,10,Sacred Heart,12:12.40,FINISHED,milesplit,https://ky.milesplit.com/meets/647345/results
+2024-11-02,xc,,,KHSAA State Cross Country Championships,3A,5000,101,Libby Gipe,10,Sacred Heart,21:23.15,FINISHED,milesplit,https://ky.milesplit.com/meets/627923/results?type=formatted
+2024-10-26,xc,,,KHSAA Region 4 Class 3A,Varsity,5000,26,Libby Gipe,10,Sacred Heart,20:25.96,FINISHED,milesplit,https://ky.milesplit.com/meets/642496/results?type=formatted
+2024-10-04,xc,,,Louisville XC Classic,Invitational,5000,34,Libby Gipe,10,Sacred Heart,21:20.20,FINISHED,milesplit,https://ky.milesplit.com/meets/579413/results?type=formatted
+2024-09-20,xc,,,Trinity / Valkyrie Invitational,Seeded,5000,78,Libby Gipe,10,Sacred Heart,20:22.17,FINISHED,milesplit,https://ky.milesplit.com/meets/598802/results?type=formatted
+2024-09-13,xc,,,The Southern Showcase - Powered by Huntsville High School,Championship,5000,126,Libby Gipe,10,Sacred Heart,21:07.95,FINISHED,milesplit,https://ky.milesplit.com/meets/582631/results?type=formatted
+2024-08-31,xc,,,Central Kentucky Run for the Gold,Varsity,5000,76,Libby Gipe,10,Sacred Heart,21:22.50,FINISHED,milesplit,https://ky.milesplit.com/meets/616960/results?type=formatted
+2024-08-24,xc,,,St Xavier Tiger Run,Varsity,5000,23,Libby Gipe,10,Sacred Heart,20:30.40,FINISHED,milesplit,https://ky.milesplit.com/meets/635352/results?type=formatted
+2023-10-19,xc,,,Metro JV Regional,JV,5000,13,Libby Gipe,9,Sacred Heart,21:09.08,FINISHED,milesplit,https://ky.milesplit.com/meets/509553/results?type=formatted
+2023-10-03,xc,,,KTCCCA High School Meet of Champions,High School,5000,60,Libby Gipe,9,Sacred Heart,24:05.77,FINISHED,milesplit,https://ky.milesplit.com/meets/566955/results?type=formatted
+2023-09-29,xc,,,Louisville XC Classic,Open · Open,5000,12,Libby Gipe,9,Sacred Heart,22:54.30,FINISHED,milesplit,https://ky.milesplit.com/meets/515295/results?type=formatted
+2023-09-23,xc,,,Midwest Catholic XC Championships,Open · Open,5000,6,Libby Gipe,9,Sacred Heart,22:40.70,FINISHED,milesplit,https://ky.milesplit.com/meets/520427/results?type=formatted
+2023-09-15,xc,,,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,10,Libby Gipe,9,Sacred Heart,22:08.70,FINISHED,milesplit,https://ky.milesplit.com/meets/525162/results?type=formatted
+2023-09-05,xc,,,SHA XC Newcomer @ Seneca Series Meet 2 - HS & MS ,Varsity,4000,1,Libby Gipe,9,Sacred Heart,18:06.34,FINISHED,milesplit,https://ky.milesplit.com/meets/562563/results?type=formatted
+2023-09-02,xc,,,City Auto MEMPHIS TWILIGHT XC CLASSIC,JV,5000,22,Libby Gipe,9,Sacred Heart,23:35.43,FINISHED,milesplit,https://ky.milesplit.com/meets/525153/results?type=formatted
+2023-08-29,xc,,,SHA XC Newcomer @ Seneca Series Meet 1 - HS & MS,Varsity,4000,2,Libby Gipe,9,Sacred Heart,18:14.09,FINISHED,milesplit,https://ky.milesplit.com/meets/562562/results?type=formatted
+2023-08-26,xc,,,STXXC Tiger Run,Division B,5000,27,Libby Gipe,9,Sacred Heart,23:33.62,FINISHED,milesplit,https://ky.milesplit.com/meets/561943/results?type=formatted

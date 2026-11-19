@@ -1,2 +1,2 @@
-﻿date,sport,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
-2017-09-09,xc,Brown County Invitational,JV,5000,114,Lillian Garner,11,Sacred Heart,24:40.00,FINISHED,milesplit,https://ky.milesplit.com/meets/287912/results
+﻿date,sport,season_type,event_name,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
+2017-09-09,xc,,,Brown County Invitational,JV,5000,114,Lillian Garner,11,Sacred Heart,24:40.00,FINISHED,milesplit,https://ky.milesplit.com/meets/287912/results

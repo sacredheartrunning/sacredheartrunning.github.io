@@ -1,16 +1,24 @@
-﻿date,sport,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
-2023-10-28,xc,KHSAA State Cross Country Championships,Varsity,5000,145,Greta Stall,10,Sacred Heart,22:21.02,FINISHED,milesplit,https://ky.milesplit.com/meets/572980/results?type=formatted
-2023-10-21,xc,KHSAA Region 4 Class 3A,Varsity,5000,42,Greta Stall,10,Sacred Heart,21:32.59,FINISHED,milesplit,https://ky.milesplit.com/meets/575245/results?type=formatted
-2023-10-03,xc,KTCCCA High School Meet of Champions,High School,5000,58,Greta Stall,10,Sacred Heart,24:01.50,FINISHED,milesplit,https://ky.milesplit.com/meets/566955/results?type=formatted
-2023-09-29,xc,Louisville XC Classic,Open · Open,5000,20,Greta Stall,10,Sacred Heart,23:21.00,FINISHED,milesplit,https://ky.milesplit.com/meets/515295/results?type=formatted
-2023-09-23,xc,Midwest Catholic XC Championships,Open · Open,5000,7,Greta Stall,10,Sacred Heart,22:41.80,FINISHED,milesplit,https://ky.milesplit.com/meets/520427/results?type=formatted
-2023-09-15,xc,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,22,Greta Stall,10,Sacred Heart,23:26.90,FINISHED,milesplit,https://ky.milesplit.com/meets/525162/results?type=formatted
-2023-09-02,xc,City Auto MEMPHIS TWILIGHT XC CLASSIC,JV,5000,20,Greta Stall,10,Sacred Heart,23:20.93,FINISHED,milesplit,https://ky.milesplit.com/meets/525153/results?type=formatted
-2023-08-26,xc,STXXC Tiger Run,Division B,5000,32,Greta Stall,10,Sacred Heart,23:42.06,FINISHED,milesplit,https://ky.milesplit.com/meets/561943/results?type=formatted
-2023-08-19,xc,Central Kentucky Run for the Gold,JV,5000,15,Greta Stall,10,Sacred Heart,23:14.39,FINISHED,milesplit,https://ky.milesplit.com/meets/556928/results?type=formatted
-2022-10-20,xc,Metro JV Regional,JV,5000,62,Greta Stall,9,Sacred Heart,23:27.24,FINISHED,milesplit,https://ky.milesplit.com/meets/505270/results?type=formatted
-2022-10-14,xc,KTCCCA Meet of Champions ,Varsity,5000,129,Greta Stall,9,Sacred Heart,25:29.56,FINISHED,milesplit,https://ky.milesplit.com/meets/496752/results?type=formatted
-2022-09-30,xc,Louisville XC Classic,JV,5000,79,Greta Stall,9,Sacred Heart,25:36.60,FINISHED,milesplit,https://ky.milesplit.com/meets/458220/results?type=formatted
-2022-09-16,xc,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,54,Greta Stall,9,Sacred Heart,26:41.70,FINISHED,milesplit,https://ky.milesplit.com/meets/462003/results?type=formatted
-2022-09-03,xc,Ryle Invitational ,JV,5000,54,Greta Stall,9,Sacred Heart,27:43.74,FINISHED,milesplit,https://ky.milesplit.com/meets/478729/results?type=formatted
-2022-08-27,xc,Tiger Run,Division B,5000,92,Greta Stall,9,Sacred Heart,28:02.59,FINISHED,milesplit,https://ky.milesplit.com/meets/484033/results?type=formatted
+﻿date,sport,season_type,event_name,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
+2024-05-20,track,Outdoor,3200m,Class 3A Region 4,Outdoor · 3200m · Varsity,3200,11,Greta Stall,10,Sacred Heart,13:14.99,FINISHED,milesplit,https://ky.milesplit.com/meets/615734/results
+2024-05-09,track,Outdoor,3200m,Louisville Area JV Championship,Outdoor · 3200m · JV,3200,1,Greta Stall,10,Sacred Heart,13:32.86,FINISHED,milesplit,https://ky.milesplit.com/meets/595229/results
+2024-03-12,track,Outdoor,1600m,SHA Limited Event HS & MS Night,Outdoor · 1600m · Varsity,1600,4,Greta Stall,10,Sacred Heart,6:18.78,FINISHED,milesplit,https://ky.milesplit.com/meets/589049/results
+2024-02-03,track,Indoor,Mile,Louisville Indoor Games,Indoor · Mile · High School,1609.344,61,Greta Stall,10,Sacred Heart,6:13.18,FINISHED,milesplit,https://ky.milesplit.com/meets/585349/results
+2023-10-28,xc,,,KHSAA State Cross Country Championships,Varsity,5000,145,Greta Stall,10,Sacred Heart,22:21.02,FINISHED,milesplit,https://ky.milesplit.com/meets/572980/results?type=formatted
+2023-10-21,xc,,,KHSAA Region 4 Class 3A,Varsity,5000,42,Greta Stall,10,Sacred Heart,21:32.59,FINISHED,milesplit,https://ky.milesplit.com/meets/575245/results?type=formatted
+2023-10-03,xc,,,KTCCCA High School Meet of Champions,High School,5000,58,Greta Stall,10,Sacred Heart,24:01.50,FINISHED,milesplit,https://ky.milesplit.com/meets/566955/results?type=formatted
+2023-09-29,xc,,,Louisville XC Classic,Open · Open,5000,20,Greta Stall,10,Sacred Heart,23:21.00,FINISHED,milesplit,https://ky.milesplit.com/meets/515295/results?type=formatted
+2023-09-23,xc,,,Midwest Catholic XC Championships,Open · Open,5000,7,Greta Stall,10,Sacred Heart,22:41.80,FINISHED,milesplit,https://ky.milesplit.com/meets/520427/results?type=formatted
+2023-09-15,xc,,,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,22,Greta Stall,10,Sacred Heart,23:26.90,FINISHED,milesplit,https://ky.milesplit.com/meets/525162/results?type=formatted
+2023-09-02,xc,,,City Auto MEMPHIS TWILIGHT XC CLASSIC,JV,5000,20,Greta Stall,10,Sacred Heart,23:20.93,FINISHED,milesplit,https://ky.milesplit.com/meets/525153/results?type=formatted
+2023-08-26,xc,,,STXXC Tiger Run,Division B,5000,32,Greta Stall,10,Sacred Heart,23:42.06,FINISHED,milesplit,https://ky.milesplit.com/meets/561943/results?type=formatted
+2023-08-19,xc,,,Central Kentucky Run for the Gold,JV,5000,15,Greta Stall,10,Sacred Heart,23:14.39,FINISHED,milesplit,https://ky.milesplit.com/meets/556928/results?type=formatted
+2023-04-21,track,Outdoor,800m,Eastern Relays,Outdoor · 800m · Open,800,36,Greta Stall,9,Sacred Heart,3:00.14,FINISHED,milesplit,https://ky.milesplit.com/meets/507446/results
+2023-04-11,track,Outdoor,1600m,Saint Xavier Master Meet #2 (JV Meet) Full,Outdoor · 1600m · High School,1600,20,Greta Stall,9,Sacred Heart,6:31.94,FINISHED,milesplit,https://ky.milesplit.com/meets/513098/results
+2023-04-11,track,Outdoor,800m,Saint Xavier Master Meet #2 (JV Meet) Full,Outdoor · 800m · High School,800,23,Greta Stall,9,Sacred Heart,2:54.24,FINISHED,milesplit,https://ky.milesplit.com/meets/513098/results
+2023-03-21,track,Outdoor,1600m,Saint Xavier Master Meet #1,Outdoor · 1600m · High School,1600,10,Greta Stall,9,Sacred Heart,6:34.45,FINISHED,milesplit,https://ky.milesplit.com/meets/513094/results
+2022-10-20,xc,,,Metro JV Regional,JV,5000,62,Greta Stall,9,Sacred Heart,23:27.24,FINISHED,milesplit,https://ky.milesplit.com/meets/505270/results?type=formatted
+2022-10-14,xc,,,KTCCCA Meet of Champions ,Varsity,5000,129,Greta Stall,9,Sacred Heart,25:29.56,FINISHED,milesplit,https://ky.milesplit.com/meets/496752/results?type=formatted
+2022-09-30,xc,,,Louisville XC Classic,JV,5000,79,Greta Stall,9,Sacred Heart,25:36.60,FINISHED,milesplit,https://ky.milesplit.com/meets/458220/results?type=formatted
+2022-09-16,xc,,,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,54,Greta Stall,9,Sacred Heart,26:41.70,FINISHED,milesplit,https://ky.milesplit.com/meets/462003/results?type=formatted
+2022-09-03,xc,,,Ryle Invitational ,JV,5000,54,Greta Stall,9,Sacred Heart,27:43.74,FINISHED,milesplit,https://ky.milesplit.com/meets/478729/results?type=formatted
+2022-08-27,xc,,,Tiger Run,Division B,5000,92,Greta Stall,9,Sacred Heart,28:02.59,FINISHED,milesplit,https://ky.milesplit.com/meets/484033/results?type=formatted

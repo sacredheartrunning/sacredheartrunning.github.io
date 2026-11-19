@@ -1,6 +1,10 @@
-﻿date,sport,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
-2026-10-22,xc,Metro JV Regional XC presented by DC Timing,JV,5000,80,Sesen Yonas,10,Sacred Heart,25:57.2,FINISHED,athletic.net,https://www.athletic.net/CrossCountry/meet/286720/results/1142183
-2026-10-10,xc,Haunted Woods Classic,JV,5000,92,Sesen Yonas,10,Sacred Heart,27:18.90,FINISHED,milesplit,https://ky.milesplit.com/meets/766119/results?type=formatted
-2026-09-23,xc,"St. X XC Champions Series Meet 2 -JV, MS & ES",JV,5000,32,Sesen Yonas,10,Sacred Heart,25:32.00,FINISHED,milesplit,https://ky.milesplit.com/meets/766785/results?type=formatted
-2026-09-19,xc,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,102,Sesen Yonas,10,Sacred Heart,27:33.50,FINISHED,milesplit,https://ky.milesplit.com/meets/755977/results?type=formatted
-2026-08-25,xc,AHS-SHA Palindrome JV Classic,JV,3000,9,Sesen Yonas,,Sacred Heart,14:41.10,FINISHED,milesplit,https://ky.milesplit.com/meets/775574-ahs-sha-palindrome-jv-classic-girls-only-2026/results/1313597/raw
+﻿date,sport,season_type,event_name,meet_name,division,distance_m,place,athlete,grade,team,time_text,status,source,source_url
+2026-10-22,xc,,,Metro JV Regional XC presented by DC Timing,JV,5000,80,Sesen Yonas,10,Sacred Heart,25:57.2,FINISHED,athletic.net,https://www.athletic.net/CrossCountry/meet/286720/results/1142183
+2026-10-10,xc,,,Haunted Woods Classic,JV,5000,92,Sesen Yonas,10,Sacred Heart,27:18.90,FINISHED,milesplit,https://ky.milesplit.com/meets/766119/results?type=formatted
+2026-09-23,xc,,,"St. X XC Champions Series Meet 2 -JV, MS & ES",JV,5000,32,Sesen Yonas,10,Sacred Heart,25:32.00,FINISHED,milesplit,https://ky.milesplit.com/meets/766785/results?type=formatted
+2026-09-19,xc,,,Trinity / Valkyrie Invitational,Freshman/Sophomore,5000,102,Sesen Yonas,10,Sacred Heart,27:33.50,FINISHED,milesplit,https://ky.milesplit.com/meets/755977/results?type=formatted
+2026-08-25,xc,,,AHS-SHA Palindrome JV Classic,JV,3000,9,Sesen Yonas,,Sacred Heart,14:41.10,FINISHED,milesplit,https://ky.milesplit.com/meets/775574-ahs-sha-palindrome-jv-classic-girls-only-2026/results/1313597/raw
+2026-05-08,track,Outdoor,800m,Metro Louisville Freshman Championships,Outdoor · 800m · Freshman,800,7,Sesen Yonas,9,Sacred Heart,2:53.47,FINISHED,milesplit,https://ky.milesplit.com/meets/741240/results
+2026-04-28,track,Outdoor,800m,St. Xavier JV Meet 2,Outdoor · 800m · JV,800,26,Sesen Yonas,9,Sacred Heart,2:56.61,FINISHED,milesplit,https://ky.milesplit.com/meets/741235/results
+2026-04-22,track,Outdoor,800m,AHS JV Mini-Meet,Outdoor · 800m · JV,800,18,Sesen Yonas,9,Sacred Heart,3:05.65,FINISHED,milesplit,https://ky.milesplit.com/meets/741226/results
+2026-03-25,track,Outdoor,800m,AOC Distance Night,Outdoor · 800m · Varsity,800,35,Sesen Yonas,9,Sacred Heart,3:10.70,FINISHED,milesplit,https://ky.milesplit.com/meets/719459/results

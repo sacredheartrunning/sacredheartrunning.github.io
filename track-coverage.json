@@ -1,0 +1,952 @@
+[
+  {
+    "season": "2023 Indoor",
+    "meet": "Eastern Indoors",
+    "source_url": "https://ky.milesplit.com/meets/507447/results",
+    "individual": 1,
+    "with_splits": 1,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2023 Indoor",
+    "meet": "President's Day Weekend Invite",
+    "source_url": "https://ky.milesplit.com/meets/508025/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No matching distance results in feed"
+  },
+  {
+    "season": "2023 Indoor",
+    "meet": "Illinois Top Times",
+    "source_url": "https://ky.milesplit.com/meets/504952/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No matching distance results in feed"
+  },
+  {
+    "season": "2024 Indoor",
+    "meet": "Louisville Indoor Games",
+    "source_url": "https://ky.milesplit.com/meets/585349/results",
+    "individual": 7,
+    "with_splits": 7,
+    "relays": 1,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2024 Indoor",
+    "meet": "Eastern Indoors",
+    "source_url": "https://ky.milesplit.com/meets/579414/results",
+    "individual": 6,
+    "with_splits": 6,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2024 Indoor",
+    "meet": "Class 3A KHSAA Indoor Track & Field State Championship",
+    "source_url": "https://ky.milesplit.com/meets/594083/results",
+    "individual": 2,
+    "with_splits": 2,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Indoor",
+    "meet": "Border Battle",
+    "source_url": "https://ky.milesplit.com/meets/636773/results",
+    "individual": 4,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Indoor",
+    "meet": "JCPS JV Series #2",
+    "source_url": "https://ky.milesplit.com/meets/650192/results",
+    "individual": 7,
+    "with_splits": 7,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Indoor",
+    "meet": "Eastern Indoors Invite",
+    "source_url": "https://ky.milesplit.com/meets/652938/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No posted feed; may be a duplicate schedule entry"
+  },
+  {
+    "season": "2025 Indoor",
+    "meet": "Eastern Indoors",
+    "source_url": "https://ky.milesplit.com/meets/638834/results",
+    "individual": 5,
+    "with_splits": 5,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Indoor",
+    "meet": "JCPS HS Dev League Week 4",
+    "source_url": "https://ky.milesplit.com/meets/652645/results",
+    "individual": 9,
+    "with_splits": 9,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Indoor",
+    "meet": "High School Classic",
+    "source_url": "https://ky.milesplit.com/meets/640220/results",
+    "individual": 6,
+    "with_splits": 0,
+    "relays": 1,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Indoor",
+    "meet": "KHSAA Indoor Track & Field State Championships ",
+    "source_url": "https://ky.milesplit.com/meets/652433/results",
+    "individual": 4,
+    "with_splits": 0,
+    "relays": 1,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Indoor",
+    "meet": "2025 CLASS 3A KHSAA STATE INDOOR T&F MEET PRESENTED BY UK HEALTH",
+    "source_url": "https://ky.milesplit.com/meets/666458/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No posted feed; may be a duplicate schedule entry"
+  },
+  {
+    "season": "2026 Indoor",
+    "meet": "Border Battle",
+    "source_url": "https://ky.milesplit.com/meets/709527/results",
+    "individual": 3,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Indoor",
+    "meet": "Eastern Indoors",
+    "source_url": "https://ky.milesplit.com/meets/719763/results",
+    "individual": 6,
+    "with_splits": 6,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Indoor",
+    "meet": "JCPS Last Chance Meet",
+    "source_url": "https://ky.milesplit.com/meets/731352/results",
+    "individual": 3,
+    "with_splits": 3,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Indoor",
+    "meet": "KTCCCA High School Classic",
+    "source_url": "https://ky.milesplit.com/meets/719611/results",
+    "individual": 2,
+    "with_splits": 2,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Indoor",
+    "meet": "Class 3A KHSAA Indoor Track & Field State Championships",
+    "source_url": "https://ky.milesplit.com/meets/729287/results",
+    "individual": 3,
+    "with_splits": 3,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2024 Outdoor",
+    "meet": "Lloyd White Memorial Distance Festival",
+    "source_url": "https://ky.milesplit.com/meets/577293/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No matching distance results in feed"
+  },
+  {
+    "season": "2024 Outdoor",
+    "meet": "SHA Limited Event HS & MS Night",
+    "source_url": "https://ky.milesplit.com/meets/589049/results",
+    "individual": 5,
+    "with_splits": 0,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2024 Outdoor",
+    "meet": "Harry Greschel Invitational",
+    "source_url": "https://ky.milesplit.com/meets/569742/results",
+    "individual": 3,
+    "with_splits": 0,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2024 Outdoor",
+    "meet": "St Xavier All-Comers 1",
+    "source_url": "https://ky.milesplit.com/meets/593509/results",
+    "individual": 10,
+    "with_splits": 10,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2024 Outdoor",
+    "meet": "OC Kick-Off Classic",
+    "source_url": "https://ky.milesplit.com/meets/580857/results",
+    "individual": 6,
+    "with_splits": 0,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2024 Outdoor",
+    "meet": "SHA Limited Event HS & MS Night Meet 2",
+    "source_url": "https://ky.milesplit.com/meets/591205/results",
+    "individual": 8,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2024 Outdoor",
+    "meet": "Tyson & Trinity Gay Invitational",
+    "source_url": "https://ky.milesplit.com/meets/580731/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No matching distance results in feed"
+  },
+  {
+    "season": "2024 Outdoor",
+    "meet": "Johnny Conn Invitational",
+    "source_url": "https://ky.milesplit.com/meets/583055/results",
+    "individual": 5,
+    "with_splits": 3,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2024 Outdoor",
+    "meet": "ST X Master Meet 2",
+    "source_url": "https://ky.milesplit.com/meets/593511/results",
+    "individual": 5,
+    "with_splits": 4,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2024 Outdoor",
+    "meet": "Eastern Relays",
+    "source_url": "https://ky.milesplit.com/meets/579410/results",
+    "individual": 4,
+    "with_splits": 4,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2024 Outdoor",
+    "meet": "Brother Borgia/Coach Cooper Invitational",
+    "source_url": "https://ky.milesplit.com/meets/593513/results",
+    "individual": 5,
+    "with_splits": 5,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2024 Outdoor",
+    "meet": "Red Devil Inferno Classic",
+    "source_url": "https://ky.milesplit.com/meets/599914/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No matching distance results in feed"
+  },
+  {
+    "season": "2024 Outdoor",
+    "meet": "Louisville Freshman Championship",
+    "source_url": "https://ky.milesplit.com/meets/554538/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No posted feed; may be a duplicate schedule entry"
+  },
+  {
+    "season": "2024 Outdoor",
+    "meet": "Louisville Area JV Championship",
+    "source_url": "https://ky.milesplit.com/meets/595229/results",
+    "individual": 5,
+    "with_splits": 5,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2024 Outdoor",
+    "meet": "Louisville Meet of Champions",
+    "source_url": "https://ky.milesplit.com/meets/583135/results",
+    "individual": 3,
+    "with_splits": 3,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2024 Outdoor",
+    "meet": "Class 3A Region 4",
+    "source_url": "https://ky.milesplit.com/meets/615734/results",
+    "individual": 5,
+    "with_splits": 0,
+    "relays": 1,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2024 Outdoor",
+    "meet": "KHSAA Class 3A Track & Field State Championship",
+    "source_url": "https://ky.milesplit.com/meets/620175/results",
+    "individual": 1,
+    "with_splits": 1,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "Lloyd White Memorial Distance Festival",
+    "source_url": "https://ky.milesplit.com/meets/647345/results",
+    "individual": 9,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "St Xavier JV Mini Meet 1",
+    "source_url": "https://ky.milesplit.com/meets/658423/results",
+    "individual": 21,
+    "with_splits": 21,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "RunTown Distance Festival",
+    "source_url": "https://ky.milesplit.com/meets/658427/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No matching distance results in feed"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "OC Kick-Off Classic",
+    "source_url": "https://ky.milesplit.com/meets/639087/results",
+    "individual": 6,
+    "with_splits": 6,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "KYtrackXC.com 5K Showdown",
+    "source_url": "https://ky.milesplit.com/meets/660826/results",
+    "individual": 1,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "Ballard Quad TF Meet 2",
+    "source_url": "https://ky.milesplit.com/meets/656464/results",
+    "individual": 15,
+    "with_splits": 0,
+    "relays": 1,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "Johnny Conn Invitational",
+    "source_url": "https://ky.milesplit.com/meets/634109/results",
+    "individual": 6,
+    "with_splits": 6,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "St. X JV Series Meet 2",
+    "source_url": "https://ky.milesplit.com/meets/689436/results",
+    "individual": 16,
+    "with_splits": 16,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "Eastern Relays",
+    "source_url": "https://ky.milesplit.com/meets/638835/results",
+    "individual": 5,
+    "with_splits": 4,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "Sacred Heart Academy Limited Event HS & MS Meet",
+    "source_url": "https://ky.milesplit.com/meets/655480/results",
+    "individual": 11,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "Brother Borgia Coach Cooper Invitational",
+    "source_url": "https://ky.milesplit.com/meets/663643/results",
+    "individual": 4,
+    "with_splits": 4,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "St X JV Series Meet 3",
+    "source_url": "https://ky.milesplit.com/meets/686307/results",
+    "individual": 7,
+    "with_splits": 7,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "Oldham County Sundown ",
+    "source_url": "https://ky.milesplit.com/meets/639088/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No matching distance results in feed"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "Kentucky Dream Mile",
+    "source_url": "https://ky.milesplit.com/meets/679354/results",
+    "individual": 1,
+    "with_splits": 1,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "Run for the Roses 3200",
+    "source_url": "https://ky.milesplit.com/meets/641769/results",
+    "individual": 2,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "Red Devil Inferno Classic",
+    "source_url": "https://ky.milesplit.com/meets/662963/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No matching distance results in feed"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "Metro Louisville Freshman Championships",
+    "source_url": "https://ky.milesplit.com/meets/689441/results",
+    "individual": 5,
+    "with_splits": 5,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "Louisville Meet of Champions",
+    "source_url": "https://ky.milesplit.com/meets/634112/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No posted feed; may be a duplicate schedule entry"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "Metro Meet of Champions",
+    "source_url": "https://ky.milesplit.com/meets/692790/results",
+    "individual": 6,
+    "with_splits": 4,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "Last Chance Distance Meet",
+    "source_url": "https://ky.milesplit.com/meets/690286/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No posted feed; may be a duplicate schedule entry"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "Class 3A Region 4",
+    "source_url": "https://ky.milesplit.com/meets/681768/results",
+    "individual": 6,
+    "with_splits": 0,
+    "relays": 1,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "KHSAA Track & Field State Championship",
+    "source_url": "https://ky.milesplit.com/meets/660140/results",
+    "individual": 3,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2025 Outdoor",
+    "meet": "Class 3A KHSAA Track & Field State Championship",
+    "source_url": "https://ky.milesplit.com/meets/693738/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No posted feed; may be a duplicate schedule entry"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "Lloyd White Memorial Distance Festival",
+    "source_url": "https://ky.milesplit.com/meets/709206/results",
+    "individual": 9,
+    "with_splits": 9,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "North Oldham Relays",
+    "source_url": "https://ky.milesplit.com/meets/716090/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No matching distance results in feed"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "Ballard JV Quad #1",
+    "source_url": "https://ky.milesplit.com/meets/740502/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No matching distance results in feed"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "OC Kick-Off Classic",
+    "source_url": "https://ky.milesplit.com/meets/697508/results",
+    "individual": 6,
+    "with_splits": 6,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "Oldham County Kickoff",
+    "source_url": "https://ky.milesplit.com/meets/741299/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No posted feed; may be a duplicate schedule entry"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "AOC Distance Night",
+    "source_url": "https://ky.milesplit.com/meets/719459/results",
+    "individual": 16,
+    "with_splits": 16,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "Johnny Conn Invitational",
+    "source_url": "https://ky.milesplit.com/meets/695584/results",
+    "individual": 5,
+    "with_splits": 3,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "St X JV Meet 1",
+    "source_url": "https://ky.milesplit.com/meets/729588/results",
+    "individual": 6,
+    "with_splits": 6,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "Sacred Heart HS All-Comers",
+    "source_url": "https://ky.milesplit.com/meets/741215/results",
+    "individual": 20,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "Eastern Relays",
+    "source_url": "https://ky.milesplit.com/meets/713518/results",
+    "individual": 5,
+    "with_splits": 4,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "AHS JV Mini-Meet",
+    "source_url": "https://ky.milesplit.com/meets/741226/results",
+    "individual": 6,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "Brother Borgia/Coach Cooper Invitational",
+    "source_url": "https://ky.milesplit.com/meets/721285/results",
+    "individual": 5,
+    "with_splits": 5,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "St. Xavier JV Meet 2",
+    "source_url": "https://ky.milesplit.com/meets/741235/results",
+    "individual": 13,
+    "with_splits": 13,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "Oldham County Sundown",
+    "source_url": "https://ky.milesplit.com/meets/697509/results",
+    "individual": 7,
+    "with_splits": 0,
+    "relays": 1,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "Kentucky Dream Mile",
+    "source_url": "https://ky.milesplit.com/meets/754742/results",
+    "individual": 1,
+    "with_splits": 1,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "Metro JV Championships",
+    "source_url": "https://ky.milesplit.com/meets/741237/results",
+    "individual": 8,
+    "with_splits": 8,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "Louisville Meet of Champions",
+    "source_url": "https://ky.milesplit.com/meets/716301/results",
+    "individual": 1,
+    "with_splits": 1,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "Metro Louisville Freshman Championships",
+    "source_url": "https://ky.milesplit.com/meets/741240/results",
+    "individual": 4,
+    "with_splits": 4,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "IATC Mike Henderson Girls MS Championships",
+    "source_url": "https://ky.milesplit.com/meets/760366/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No matching distance results in feed"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "Class 3A Region 4",
+    "source_url": "https://ky.milesplit.com/meets/751524/results",
+    "individual": 6,
+    "with_splits": 0,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2026 Outdoor",
+    "meet": "Class 3A KHSAA Track & Field State Championship",
+    "source_url": "https://ky.milesplit.com/meets/745058/results",
+    "individual": 1,
+    "with_splits": 0,
+    "relays": 1,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2023 Outdoor",
+    "meet": "Lloyd White Memorial Distance Festival",
+    "source_url": "https://ky.milesplit.com/meets/499297/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No matching distance results in feed"
+  },
+  {
+    "season": "2023 Outdoor",
+    "meet": "SHA Master Meet 1",
+    "source_url": "https://ky.milesplit.com/meets/517286/results",
+    "individual": 12,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2023 Outdoor",
+    "meet": "Saint Xavier Master Meet #1",
+    "source_url": "https://ky.milesplit.com/meets/513094/results",
+    "individual": 12,
+    "with_splits": 0,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2023 Outdoor",
+    "meet": "OC Kick-Off Classic",
+    "source_url": "https://ky.milesplit.com/meets/506606/results",
+    "individual": 9,
+    "with_splits": 0,
+    "relays": 1,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2023 Outdoor",
+    "meet": "SHA Sprint Specialty & MS Relay Night",
+    "source_url": "https://ky.milesplit.com/meets/517291/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 1,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2023 Outdoor",
+    "meet": "Saint Xavier Master Meet #2 (JV Meet) Full",
+    "source_url": "https://ky.milesplit.com/meets/513098/results",
+    "individual": 17,
+    "with_splits": 0,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2023 Outdoor",
+    "meet": "Johnny Conn Invitational",
+    "source_url": "https://ky.milesplit.com/meets/513051/results",
+    "individual": 4,
+    "with_splits": 4,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2023 Outdoor",
+    "meet": "Eastern Relays",
+    "source_url": "https://ky.milesplit.com/meets/507446/results",
+    "individual": 6,
+    "with_splits": 3,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2023 Outdoor",
+    "meet": "Brother Borgia/Coach Cooper Invitational",
+    "source_url": "https://ky.milesplit.com/meets/510206/results",
+    "individual": 5,
+    "with_splits": 5,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2023 Outdoor",
+    "meet": "St. X JV Meet #2",
+    "source_url": "https://ky.milesplit.com/meets/513099/results",
+    "individual": 8,
+    "with_splits": 0,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2023 Outdoor",
+    "meet": "Louisville Freshman Championship",
+    "source_url": "https://ky.milesplit.com/meets/484004/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No matching distance results in feed"
+  },
+  {
+    "season": "2023 Outdoor",
+    "meet": "Louisville Area JV Championship",
+    "source_url": "https://ky.milesplit.com/meets/513122/results",
+    "individual": 2,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2023 Outdoor",
+    "meet": "Louisville Meet of Champions presented by UPSJobsKY.com",
+    "source_url": "https://ky.milesplit.com/meets/513058/results",
+    "individual": 0,
+    "with_splits": 0,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "No matching distance results in feed"
+  },
+  {
+    "season": "2023 Outdoor",
+    "meet": "Class 3A Region 4",
+    "source_url": "https://ky.milesplit.com/meets/547731/results",
+    "individual": 4,
+    "with_splits": 4,
+    "relays": 1,
+    "with_lineup": 1,
+    "coverage": "Loaded"
+  },
+  {
+    "season": "2023 Outdoor",
+    "meet": "KHSAA Class 3A Track & Field State Championship",
+    "source_url": "https://ky.milesplit.com/meets/540529/results",
+    "individual": 1,
+    "with_splits": 1,
+    "relays": 0,
+    "with_lineup": 0,
+    "coverage": "Loaded"
+  }
+]
